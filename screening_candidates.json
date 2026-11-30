@@ -14,5 +14,31 @@
     ],
     "theaterCount": 40,
     "firstSeenDate": "2026-11-16"
+  },
+  {
+    "movieCd": "20247221",
+    "kobisNm": "폭설",
+    "formats": [
+      "4DX",
+      "DOLBYVISION",
+      "SUPERPLEX"
+    ],
+    "premiumFormats": [
+      "4DX"
+    ],
+    "theaterCount": 34,
+    "firstSeenDate": "2026-11-30"
+  },
+  {
+    "movieCd": "20269088",
+    "kobisNm": "듄: 파트 2 특별판",
+    "formats": [
+      "IMAX190"
+    ],
+    "premiumFormats": [
+      "IMAX190"
+    ],
+    "theaterCount": 23,
+    "firstSeenDate": "2026-11-30"
   }
 ]

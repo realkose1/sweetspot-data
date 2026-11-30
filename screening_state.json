@@ -1,11 +1,13 @@
 {
   "candidateFirstSeen": {
-    "20268264": "2026-11-16"
+    "20268264": "2026-11-16",
+    "20269088": "2026-11-30",
+    "20247221": "2026-11-30"
   },
   "lastPremiumSeen": {
-    "odyssey": "2026-11-29",
+    "odyssey": "2026-12-02",
     "spiderman": "2026-10-06",
-    "hope": "2026-11-17",
+    "hope": "2026-12-02",
     "avengersendgame": "2026-11-17",
     "reawakenedman": "2026-10-19",
     "lookback": "2026-10-20",
@@ -18,39 +20,39 @@
     "attackontitancrimsonbowandarrow": "2026-11-25",
     "chainsawmanthemovierezearc": "2026-12-01",
     "fall2deadpoint": "2026-11-22",
-    "dune": "2026-11-29",
+    "dune": "2026-12-02",
     "topgunmaverick": "2026-11-17",
     "michael": "2026-11-17",
-    "thehungergamessunriseonthereaping": "2026-12-01",
+    "thehungergamessunriseonthereaping": "2026-12-02",
     "projecthailmary": "2026-12-01",
-    "lalaland": "2026-12-01",
+    "lalaland": "2026-12-02",
     "attackontitanwingsoffreedom": "2026-12-01",
-    "hexed": "2026-12-01",
-    "tristestropiques": "2026-12-01",
-    "detectiveconanfallenangelofthehighway": "2026-12-01"
+    "hexed": "2026-12-02",
+    "tristestropiques": "2026-12-02",
+    "detectiveconanfallenangelofthehighway": "2026-12-02"
   },
   "noPremiumStreak": {
     "odyssey": 0,
-    "spiderman": 51,
-    "hope": 11,
-    "toystory5": 65,
-    "moana": 65,
-    "minions": 65,
-    "avengersendgame": 11,
-    "reawakenedman": 38,
-    "lookback": 37,
-    "whalefall": 22,
-    "guardiansofthevideogame": 11,
-    "colony": 31,
-    "streetfighter": 31,
-    "digger": 32,
+    "spiderman": 52,
+    "hope": 0,
+    "toystory5": 66,
+    "moana": 66,
+    "minions": 66,
+    "avengersendgame": 12,
+    "reawakenedman": 39,
+    "lookback": 38,
+    "whalefall": 23,
+    "guardiansofthevideogame": 12,
+    "colony": 32,
+    "streetfighter": 32,
+    "digger": 33,
     "chiikawathemoviethesecretofthemermaidisland": 0,
-    "attackontitancrimsonbowandarrow": 3,
+    "attackontitancrimsonbowandarrow": 4,
     "chainsawmanthemovierezearc": 0,
-    "fall2deadpoint": 6,
+    "fall2deadpoint": 7,
     "dune": 0,
-    "topgunmaverick": 11,
-    "michael": 11,
+    "topgunmaverick": 12,
+    "michael": 12,
     "projecthailmary": 0,
     "thehungergamessunriseonthereaping": 0,
     "lalaland": 0,
@@ -58,9 +60,9 @@
     "hexed": 0,
     "tristestropiques": 0,
     "detectiveconanfallenangelofthehighway": 0,
-    "heartofthebeast": 4
+    "heartofthebeast": 5
   },
-  "prevPremiumRowCount": 220,
+  "prevPremiumRowCount": 222,
   "handledCandidates": {
     "20241110": {
       "date": "2026-09-21",
@@ -113,17 +115,22 @@
       "reason": "하이라이트 콘서트 실황(장르: 다큐멘터리·음악). 이 앱의 대상인 영화가 아니라 콘서트 실황이라 추가하지 않음."
     },
     "20247221": {
-      "date": "2026-11-18",
+      "date": "2026-11-30",
       "action": "rejected",
-      "reason": "후보의 TMDB 값(2024.10.23 개봉, 77분, 드라마·로맨스, tmdbId 1104331)이 실제 편성작과 다른 영화로 보임. CGV 11월 특별관 라인업·나무위키상 '폭설'은 2026.11.18 개봉, 89분, 미스터리 스릴러(4DX 상영)여서 TMDB 매칭 오류 가능성이 큼. 값을 그대로 옮겨야 하므로 추가하지 않음. TMDB ID 재확인 후 재검토 필요."
+      "reason": "KOBIS의 '폭설'(4DX, 34개 극장)은 2026.11.18 개봉한 김윤석·구교환 주연 미스터리 스릴러(약 89분)인데, 후보에 붙은 TMDB 값(tmdbId 1104331, 2024.10.23, 77분, 드라마·로맨스)은 다른 작품의 것으로 보임. tmdbId·date·run·genre는 그대로 옮겨야 하고 검증기도 그 값만 허용하므로, 추가하면 meta·장르·상영시간이 모두 틀린 채 발행됨. 올바른 TMDB ID 확인 후 사람이 다시 등록 필요."
     },
     "20268264": {
-      "date": "2026-11-23",
+      "date": "2026-11-30",
       "action": "needsHuman",
       "reason": "제목이 정확히 일치하는 TMDB 항목이 없음 (검색어 '임영웅ㅣ아임 히어로 더 스타디움 2')"
+    },
+    "20269088": {
+      "date": "2026-11-30",
+      "action": "needsHuman",
+      "reason": "제목이 정확히 일치하는 TMDB 항목이 없음 (검색어 '듄: 파트 2 특별판')"
     }
   },
-  "lastRunDate": "2026-11-29",
+  "lastRunDate": "2026-11-30",
   "observedPremiumFormats": {
     "projecthailmary": [
       "4DX",
@@ -133,7 +140,13 @@
       "4DX",
       "DOLBY"
     ],
+    "dune": [
+      "DOLBY"
+    ],
     "tristestropiques": [
+      "4DX"
+    ],
+    "thehungergamessunriseonthereaping": [
       "4DX"
     ],
     "detectiveconanfallenangelofthehighway": [
@@ -143,8 +156,8 @@
     "attackontitanwingsoffreedom": [
       "4DX"
     ],
-    "dune": [
-      "IMAX190"
+    "hope": [
+      "4DX"
     ],
     "chainsawmanthemovierezearc": [
       "SCREENX"
@@ -161,7 +174,6 @@
     "colony": "2026-10-28",
     "streetfighter": "2026-10-28",
     "whalefall": "2026-11-07",
-    "hope": "2026-11-18",
     "avengersendgame": "2026-11-18",
     "guardiansofthevideogame": "2026-11-18",
     "topgunmaverick": "2026-11-18",
