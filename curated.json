@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataTimestamp": "2026-11-30T11:39:17+09:00",
+  "dataTimestamp": "2026-12-01T18:51:34+09:00",
   "works": [
     {
       "id": "odyssey",
@@ -411,7 +411,8 @@
       "meta": "2021.10.20 개봉(2022.02.09 재개봉) · 155분 · SF/모험",
       "badges": [
         "IMAX190",
-        "IMAX43"
+        "IMAX43",
+        "DOLBY"
       ],
       "hook": "IMAX 인증 디지털 카메라로 촬영해 1.43:1 풀화면 장면이 한 시간 넘게 이어지는 작품이에요",
       "open": null,
