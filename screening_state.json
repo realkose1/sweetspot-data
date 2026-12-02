@@ -2,13 +2,12 @@
   "candidateFirstSeen": {
     "20268264": "2026-11-16",
     "20269088": "2026-11-30",
-    "20247221": "2026-11-30",
-    "20268502": "2026-12-01"
+    "20247221": "2026-11-30"
   },
   "lastPremiumSeen": {
-    "odyssey": "2026-12-03",
+    "odyssey": "2026-12-04",
     "spiderman": "2026-10-06",
-    "hope": "2026-12-03",
+    "hope": "2026-12-05",
     "avengersendgame": "2026-11-17",
     "reawakenedman": "2026-10-19",
     "lookback": "2026-10-20",
@@ -16,54 +15,54 @@
     "guardiansofthevideogame": "2026-11-17",
     "colony": "2026-10-27",
     "streetfighter": "2026-10-27",
-    "chiikawathemoviethesecretofthemermaidisland": "2026-12-01",
+    "chiikawathemoviethesecretofthemermaidisland": "2026-12-05",
     "digger": "2026-10-25",
     "attackontitancrimsonbowandarrow": "2026-11-25",
     "chainsawmanthemovierezearc": "2026-12-01",
     "fall2deadpoint": "2026-11-22",
-    "dune": "2026-12-03",
+    "dune": "2026-12-05",
     "topgunmaverick": "2026-11-17",
     "michael": "2026-11-17",
-    "thehungergamessunriseonthereaping": "2026-12-03",
+    "thehungergamessunriseonthereaping": "2026-12-05",
     "projecthailmary": "2026-12-01",
-    "lalaland": "2026-12-03",
-    "attackontitanwingsoffreedom": "2026-12-03",
-    "hexed": "2026-12-03",
-    "tristestropiques": "2026-12-03",
-    "detectiveconanfallenangelofthehighway": "2026-12-03"
+    "lalaland": "2026-12-05",
+    "attackontitanwingsoffreedom": "2026-12-05",
+    "hexed": "2026-12-05",
+    "tristestropiques": "2026-12-05",
+    "detectiveconanfallenangelofthehighway": "2026-12-05"
   },
   "noPremiumStreak": {
     "odyssey": 0,
-    "spiderman": 53,
+    "spiderman": 54,
     "hope": 0,
-    "toystory5": 67,
-    "moana": 67,
-    "minions": 67,
-    "avengersendgame": 13,
-    "reawakenedman": 40,
-    "lookback": 39,
-    "whalefall": 24,
-    "guardiansofthevideogame": 13,
-    "colony": 33,
-    "streetfighter": 33,
-    "digger": 34,
+    "toystory5": 68,
+    "moana": 68,
+    "minions": 68,
+    "avengersendgame": 14,
+    "reawakenedman": 41,
+    "lookback": 40,
+    "whalefall": 25,
+    "guardiansofthevideogame": 14,
+    "colony": 34,
+    "streetfighter": 34,
+    "digger": 35,
     "chiikawathemoviethesecretofthemermaidisland": 0,
-    "attackontitancrimsonbowandarrow": 5,
-    "chainsawmanthemovierezearc": 0,
-    "fall2deadpoint": 8,
+    "attackontitancrimsonbowandarrow": 6,
+    "chainsawmanthemovierezearc": 1,
+    "fall2deadpoint": 9,
     "dune": 0,
-    "topgunmaverick": 13,
-    "michael": 13,
-    "projecthailmary": 0,
+    "topgunmaverick": 14,
+    "michael": 14,
+    "projecthailmary": 1,
     "thehungergamessunriseonthereaping": 0,
     "lalaland": 0,
     "attackontitanwingsoffreedom": 0,
     "hexed": 0,
     "tristestropiques": 0,
     "detectiveconanfallenangelofthehighway": 0,
-    "heartofthebeast": 6
+    "heartofthebeast": 7
   },
-  "prevPremiumRowCount": 222,
+  "prevPremiumRowCount": 209,
   "handledCandidates": {
     "20241110": {
       "date": "2026-09-21",
@@ -136,16 +135,8 @@
       "reason": "dateType이 2(디지털)라 한국 극장 개봉일이 TMDB에서 확정되지 않았음. 규칙상 개봉일을 단정할 수 없어 추가하지 않음. 개봉일이 극장 기준으로 확정되면 다시 검토."
     }
   },
-  "lastRunDate": "2026-12-01",
+  "lastRunDate": "2026-12-03",
   "observedPremiumFormats": {
-    "projecthailmary": [
-      "4DX",
-      "DOLBY"
-    ],
-    "hexed": [
-      "4DX",
-      "DOLBY"
-    ],
     "dune": [
       "DOLBY"
     ],
@@ -159,14 +150,14 @@
       "4DX",
       "SCREENX"
     ],
-    "attackontitanwingsoffreedom": [
-      "4DX"
-    ],
     "hope": [
       "4DX"
     ],
-    "chainsawmanthemovierezearc": [
-      "SCREENX"
+    "attackontitanwingsoffreedom": [
+      "4DX"
+    ],
+    "hexed": [
+      "4DX"
     ]
   },
   "noPremiumSince": {
@@ -186,6 +177,8 @@
     "michael": "2026-11-18",
     "fall2deadpoint": "2026-11-23",
     "heartofthebeast": "2026-11-25",
-    "attackontitancrimsonbowandarrow": "2026-11-27"
+    "attackontitancrimsonbowandarrow": "2026-11-27",
+    "chainsawmanthemovierezearc": "2026-12-03",
+    "projecthailmary": "2026-12-03"
   }
 }

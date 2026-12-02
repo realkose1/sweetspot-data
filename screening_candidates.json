@@ -4,7 +4,6 @@
     "kobisNm": "폭설",
     "formats": [
       "4DX",
-      "DOLBYVISION",
       "SUPERPLEX"
     ],
     "premiumFormats": [
@@ -18,12 +17,10 @@
     "kobisNm": "임영웅ㅣ아임 히어로 더 스타디움 2",
     "formats": [
       "IMAX190",
-      "IMAX43",
       "SCREENX"
     ],
     "premiumFormats": [
       "IMAX190",
-      "IMAX43",
       "SCREENX"
     ],
     "theaterCount": 40,
@@ -42,17 +39,5 @@
     ],
     "theaterCount": 26,
     "firstSeenDate": "2026-11-30"
-  },
-  {
-    "movieCd": "20268502",
-    "kobisNm": "클리프 부스의 더 뻔뻔한 모험",
-    "formats": [
-      "IMAX43"
-    ],
-    "premiumFormats": [
-      "IMAX43"
-    ],
-    "theaterCount": 1,
-    "firstSeenDate": "2026-12-01"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-01T18:47:34+09:00",
+  "checkedAt": "2026-12-03T01:39:35+09:00",
   "horizonDays": 3,
   "works": {
     "attackontitanwingsoffreedom": {
@@ -9,601 +9,457 @@
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "asiad4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "banghak4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "bucheon4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 4
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "centumcityUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "cheonanTerminalUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "cheongdam4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "cheongjuZwell4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "daeguJukjeon4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "daeguStadium4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "daeguUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 1
         },
         "daejeon4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "daejeonTerminal4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "dongsuwonUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "dongtanStation4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "gangbyeon4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "gimhae4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "godeokgangil4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "gwanggyoUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "gwangjuCheomdan4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "gyeyang4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "ilsanUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "incheon4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "jeju4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "jeonjuGosa4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "junggye4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "pyeongtaek4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "sangbongUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "seomyeon4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "sinchonArtreon4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "sinsegaeGyeonggi4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "ulsanSamsan4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 4
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "wangsimniUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "yeongdeungpo4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
-        },
-        "yeonnam4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "yeouido4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "yongsanUltra4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        }
-      }
-    },
-    "chainsawmanthemovierezearc": {
-      "halls": {
-        "incheonScreenX": {
-          "formats": [
-            "SCREENX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         }
       }
     },
     "chiikawathemoviethesecretofthemermaidisland": {
       "halls": {
-        "sujiSuperplex": {
+        "dongtanSuperplex": {
           "formats": [
             "SUPERPLEX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         }
       }
     },
     "detectiveconanfallenangelofthehighway": {
       "halls": {
-        "ansan4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
         "ansanScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "baegotScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 2
-        },
-        "banghak4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 3
         },
         "bucheon4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "bucheonScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "centumCityScreenX": {
-          "formats": [
-            "SCREENX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "centumcityUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "cheonanTerminalUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "cheongdam4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "cheonhoScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-03",
+          "lastSeen": "2026-12-05",
           "showsToday": 2
-        },
-        "daeguJukjeon4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
         },
         "daeguUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
-        "daejeonTerminalScreenX": {
+        "daejeonTerminal4dx": {
           "formats": [
-            "SCREENX"
+            "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "deungchonScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-03",
+          "lastSeen": "2026-12-05",
           "showsToday": 2
         },
         "dongsuwonUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "gangbyeon4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "gangnamScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-03",
+          "lastSeen": "2026-12-05",
           "showsToday": 2
         },
         "gangneungScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-03",
+          "lastSeen": "2026-12-05",
           "showsToday": 2
+        },
+        "gimhae4dx": {
+          "formats": [
+            "4DX"
+          ],
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "gimpoScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-03",
+          "lastSeen": "2026-12-05",
           "showsToday": 2
         },
         "godeokGangilScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-03",
+          "lastSeen": "2026-12-05",
           "showsToday": 2
-        },
-        "godeokgangil4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
         },
         "guroScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-03",
+          "lastSeen": "2026-12-05",
           "showsToday": 2
         },
         "gwanggyoUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "hongdaeScreenX": {
-          "formats": [
-            "SCREENX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "ilsanScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "ilsanUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "incheonScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 4
-        },
-        "junggye4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-04",
+          "showsToday": 6
         },
         "oriScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "pyeongtaekScreenX": {
-          "formats": [
-            "SCREENX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "sangbongScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-03",
+          "lastSeen": "2026-12-05",
           "showsToday": 2
         },
         "sangbongUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "sejongScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "seomyeonScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "sinchonArtreonScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-03",
+          "lastSeen": "2026-12-04",
           "showsToday": 2
-        },
-        "sinsegaeGyeonggi4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
         },
         "uijeongbuScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 3
         },
         "wangsimniScreenX": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "wangsimniUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "ydp": {
-          "formats": [
-            "SCREENX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "yeongdeungpo4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "yeouido4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "yongsanScreenX14": {
           "formats": [
             "SCREENX"
           ],
-          "lastSeen": "2026-12-02",
-          "showsToday": 6
-        },
-        "yongsanUltra4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         }
       }
     },
@@ -613,481 +469,166 @@
           "formats": [
             "DOLBY"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-05",
+          "showsToday": 4
         },
         "cheongjuTerminalDolbyVision": {
           "formats": [
             "DOLBYVISION"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-05",
+          "showsToday": 4
         },
         "coex": {
           "formats": [
             "DOLBY"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 5
         },
         "daeguSinsegaeDolby": {
           "formats": [
             "DOLBY"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-05",
+          "showsToday": 4
         },
         "daejeonSinsegaeDolby": {
           "formats": [
             "DOLBY"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-05",
+          "showsToday": 5
         },
         "goyangStarfieldDolbyVision": {
           "formats": [
             "DOLBYVISION"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-05",
+          "showsToday": 4
         },
         "guuiEastpoleDolbyVision": {
           "formats": [
             "DOLBYVISION"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 4
         },
         "hanamStarfieldDolby": {
           "formats": [
             "DOLBY"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-05",
+          "showsToday": 4
         },
         "mokdongDolbyVision": {
           "formats": [
             "DOLBYVISION"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-05",
+          "showsToday": 4
         },
         "namyangjuDolby": {
           "formats": [
             "DOLBY"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-05",
+          "showsToday": 4
         },
         "sangamDolbyVision": {
           "formats": [
             "DOLBYVISION"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-05",
+          "showsToday": 4
         },
         "songdoDolby": {
           "formats": [
             "DOLBY"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-05",
+          "showsToday": 5
         },
         "suwonAkDolby": {
           "formats": [
             "DOLBY"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-05",
+          "showsToday": 5
         },
         "suwonStarfieldDolbyVision": {
           "formats": [
             "DOLBYVISION"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-05",
+          "showsToday": 4
         }
       }
     },
     "hexed": {
       "halls": {
-        "ansan4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "anseongDolby": {
-          "formats": [
-            "DOLBY"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "asiad4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "banghak4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "centumcityUltra4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "cheonanPentaport4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "cheonanTerminalUltra4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "cheongdam4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "cheongjuYongamSuperplex": {
-          "formats": [
-            "SUPERPLEX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 5
-        },
-        "cheongjuZwell4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "coex": {
-          "formats": [
-            "DOLBY"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
         "coexMx4d": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 1
-        },
-        "daeguSinsegaeDolby": {
-          "formats": [
-            "DOLBY"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "daeguStadium4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "daeguUltra4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "daejeon4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "daejeonSinsegaeDolby": {
-          "formats": [
-            "DOLBY"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "daejeonTerminal4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
+          "lastSeen": "2026-12-04",
           "showsToday": 2
         },
         "dongsuwonUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "dongtanStation4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "dongtanSuperplex": {
           "formats": [
             "SUPERPLEX"
           ],
           "lastSeen": "2026-12-03",
-          "showsToday": 5
-        },
-        "eunpyeongSuperplex": {
-          "formats": [
-            "SUPERPLEX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 5
-        },
-        "gangbyeon4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "gimhae4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
           "showsToday": 1
-        },
-        "godeokgangil4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "goyangStarfieldDolbyVision": {
-          "formats": [
-            "DOLBYVISION"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "gwanggyoUltra4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "gwangjuCheomdan4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "gwangmyeongSuperplex": {
-          "formats": [
-            "SUPERPLEX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 5
-        },
-        "gyeyang4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "hanamStarfieldDolby": {
-          "formats": [
-            "DOLBY"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
         },
         "hanamStarfieldMx4d": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 1
+          "lastSeen": "2026-12-05",
+          "showsToday": 2
         },
         "ilsanUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "incheon4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "jeju4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "jeonjuGosa4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "junggye4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "mokdongDolbyVision": {
-          "formats": [
-            "DOLBYVISION"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "namyangjuDolby": {
-          "formats": [
-            "DOLBY"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "pyeongtaek4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "sangamDolbyVision": {
-          "formats": [
-            "DOLBYVISION"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "sangbongUltra4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "seomyeon4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
-        "sinsegaeGyeonggi4dx": {
+        "sujiSuperplex": {
           "formats": [
-            "4DX"
+            "SUPERPLEX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "songdoDolby": {
-          "formats": [
-            "DOLBY"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "suwonAkDolby": {
-          "formats": [
-            "DOLBY"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         },
         "suwonAkMx4d": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 1
-        },
-        "suwonStarfieldDolbyVision": {
-          "formats": [
-            "DOLBYVISION"
-          ],
-          "lastSeen": "2026-12-01",
+          "lastSeen": "2026-12-05",
           "showsToday": 2
         },
-        "wangsimniUltra4dx": {
+        "ulsanSamsan4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "wonjuMusilSuperplex": {
-          "formats": [
-            "SUPERPLEX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 6
-        },
-        "yeongdeungpo4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "yeonnam4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "yeouido4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "yongsanUltra4dx": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
         }
       }
     },
@@ -1097,267 +638,267 @@
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "asiad4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "banghak4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "bucheon4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "centumcityUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "cheonanPentaport4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "cheonanTerminalUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "cheongdam4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "cheongjuZwell4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "daeguJukjeon4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "daeguStadium4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "daeguUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 2
         },
         "daejeon4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "daejeonTerminal4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "dongsuwonUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "dongtanStation4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "gangbyeon4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "gimhae4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 4
         },
         "godeokgangil4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 4
         },
         "gwanggyoUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "gwangjuCheomdan4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "gyeyang4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "ilsanUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "incheon4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 4
         },
         "jeju4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "jeonjuGosa4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "junggye4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "pyeongtaek4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "sangbongUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 4
         },
         "seomyeon4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 4
         },
         "sinchonArtreon4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 2
         },
         "sinsegaeGyeonggi4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "ulsanSamsan4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "wangsimniUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 4
         },
         "yeongdeungpo4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "yeonnam4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 2
         },
         "yeouido4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 2
         },
         "yongsanUltra4dx": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-05",
+          "showsToday": 4
         }
       }
     },
@@ -1367,14 +908,14 @@
           "formats": [
             "SUPERPLEX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-05",
+          "showsToday": 2
         },
         "worldtower": {
           "formats": [
             "SUPERPLEX"
           ],
-          "lastSeen": "2026-12-03",
+          "lastSeen": "2026-12-04",
           "showsToday": 1
         }
       }
@@ -1385,117 +926,8 @@
           "formats": [
             "SUPERPLEX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
-        }
-      }
-    },
-    "projecthailmary": {
-      "halls": {
-        "anseongDolby": {
-          "formats": [
-            "DOLBY"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
-        },
-        "coex": {
-          "formats": [
-            "DOLBY"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 4
-        },
-        "coexMx4d": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
-        },
-        "daeguSinsegaeDolby": {
-          "formats": [
-            "DOLBY"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
-        },
-        "daejeonSinsegaeDolby": {
-          "formats": [
-            "DOLBY"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
-        },
-        "goyangStarfieldDolbyVision": {
-          "formats": [
-            "DOLBYVISION"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
-        },
-        "hanamStarfieldDolby": {
-          "formats": [
-            "DOLBY"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
-        },
-        "hanamStarfieldMx4d": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
+          "lastSeen": "2026-12-04",
           "showsToday": 2
-        },
-        "mokdongDolbyVision": {
-          "formats": [
-            "DOLBYVISION"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
-        },
-        "namyangjuDolby": {
-          "formats": [
-            "DOLBY"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
-        },
-        "sangamDolbyVision": {
-          "formats": [
-            "DOLBYVISION"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
-        },
-        "songdoDolby": {
-          "formats": [
-            "DOLBY"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 4
-        },
-        "suwonAkDolby": {
-          "formats": [
-            "DOLBY"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
-        },
-        "suwonAkMx4d": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 2
-        },
-        "suwonStarfieldDolbyVision": {
-          "formats": [
-            "DOLBYVISION"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 3
         }
       }
     },
@@ -1505,138 +937,124 @@
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 3
         },
         "dongtanSuperplex": {
           "formats": [
             "SUPERPLEX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-04",
+          "showsToday": 1
         },
         "gwangbokSuperplex": {
           "formats": [
             "SUPERPLEX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
-        },
-        "pajuUnjeongSuperplex": {
-          "formats": [
-            "SUPERPLEX"
-          ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
-        },
-        "sanginSuperplex": {
-          "formats": [
-            "SUPERPLEX"
-          ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 1
-        },
-        "sujiSuperplex": {
-          "formats": [
-            "SUPERPLEX"
-          ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
-        },
-        "suwonAkMx4d": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
-        },
-        "wonjuMusilSuperplex": {
-          "formats": [
-            "SUPERPLEX"
-          ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
-        },
-        "worldtower": {
-          "formats": [
-            "SUPERPLEX"
-          ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
-        }
-      }
-    },
-    "tristestropiques": {
-      "halls": {
-        "coexMx4d": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 1
-        },
-        "dongtanSuperplex": {
-          "formats": [
-            "SUPERPLEX"
-          ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
-        },
-        "gwangbokSuperplex": {
-          "formats": [
-            "SUPERPLEX"
-          ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 6
-        },
-        "hanamStarfieldMx4d": {
-          "formats": [
-            "4DX"
-          ],
-          "lastSeen": "2026-12-03",
+          "lastSeen": "2026-12-05",
           "showsToday": 1
         },
         "pajuUnjeongSuperplex": {
           "formats": [
             "SUPERPLEX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 4
+          "lastSeen": "2026-12-05",
+          "showsToday": 2
         },
         "sanginSuperplex": {
           "formats": [
             "SUPERPLEX"
           ],
-          "lastSeen": "2026-12-01",
-          "showsToday": 4
+          "lastSeen": "2026-12-05",
+          "showsToday": 2
         },
         "sujiSuperplex": {
           "formats": [
             "SUPERPLEX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 5
+          "lastSeen": "2026-12-05",
+          "showsToday": 1
         },
         "suwonAkMx4d": {
           "formats": [
             "4DX"
           ],
-          "lastSeen": "2026-12-03",
+          "lastSeen": "2026-12-05",
           "showsToday": 2
         },
         "wonjuMusilSuperplex": {
           "formats": [
             "SUPERPLEX"
           ],
-          "lastSeen": "2026-12-03",
-          "showsToday": 0
+          "lastSeen": "2026-12-05",
+          "showsToday": 1
         },
         "worldtower": {
           "formats": [
             "SUPERPLEX"
           ],
-          "lastSeen": "2026-12-03",
+          "lastSeen": "2026-12-04",
+          "showsToday": 1
+        }
+      }
+    },
+    "tristestropiques": {
+      "halls": {
+        "dongtanSuperplex": {
+          "formats": [
+            "SUPERPLEX"
+          ],
+          "lastSeen": "2026-12-05",
+          "showsToday": 1
+        },
+        "gwangbokSuperplex": {
+          "formats": [
+            "SUPERPLEX"
+          ],
+          "lastSeen": "2026-12-05",
           "showsToday": 5
+        },
+        "hanamStarfieldMx4d": {
+          "formats": [
+            "4DX"
+          ],
+          "lastSeen": "2026-12-05",
+          "showsToday": 3
+        },
+        "sanginSuperplex": {
+          "formats": [
+            "SUPERPLEX"
+          ],
+          "lastSeen": "2026-12-05",
+          "showsToday": 0
+        },
+        "sujiSuperplex": {
+          "formats": [
+            "SUPERPLEX"
+          ],
+          "lastSeen": "2026-12-05",
+          "showsToday": 3
+        },
+        "suwonAkMx4d": {
+          "formats": [
+            "4DX"
+          ],
+          "lastSeen": "2026-12-05",
+          "showsToday": 1
+        },
+        "wonjuMusilSuperplex": {
+          "formats": [
+            "SUPERPLEX"
+          ],
+          "lastSeen": "2026-12-05",
+          "showsToday": 3
+        },
+        "worldtower": {
+          "formats": [
+            "SUPERPLEX"
+          ],
+          "lastSeen": "2026-12-04",
+          "showsToday": 1
         }
       }
     }
