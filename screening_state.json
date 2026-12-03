@@ -5,9 +5,9 @@
     "20247221": "2026-11-30"
   },
   "lastPremiumSeen": {
-    "odyssey": "2026-12-04",
+    "odyssey": "2026-12-06",
     "spiderman": "2026-10-06",
-    "hope": "2026-12-05",
+    "hope": "2026-12-06",
     "avengersendgame": "2026-11-17",
     "reawakenedman": "2026-10-19",
     "lookback": "2026-10-20",
@@ -20,47 +20,47 @@
     "attackontitancrimsonbowandarrow": "2026-11-25",
     "chainsawmanthemovierezearc": "2026-12-01",
     "fall2deadpoint": "2026-11-22",
-    "dune": "2026-12-05",
+    "dune": "2026-12-06",
     "topgunmaverick": "2026-11-17",
     "michael": "2026-11-17",
-    "thehungergamessunriseonthereaping": "2026-12-05",
+    "thehungergamessunriseonthereaping": "2026-12-06",
     "projecthailmary": "2026-12-01",
-    "lalaland": "2026-12-05",
-    "attackontitanwingsoffreedom": "2026-12-05",
-    "hexed": "2026-12-05",
-    "tristestropiques": "2026-12-05",
-    "detectiveconanfallenangelofthehighway": "2026-12-05"
+    "lalaland": "2026-12-06",
+    "attackontitanwingsoffreedom": "2026-12-06",
+    "hexed": "2026-12-06",
+    "tristestropiques": "2026-12-06",
+    "detectiveconanfallenangelofthehighway": "2026-12-06"
   },
   "noPremiumStreak": {
     "odyssey": 0,
-    "spiderman": 54,
+    "spiderman": 55,
     "hope": 0,
-    "toystory5": 68,
-    "moana": 68,
-    "minions": 68,
-    "avengersendgame": 14,
-    "reawakenedman": 41,
-    "lookback": 40,
-    "whalefall": 25,
-    "guardiansofthevideogame": 14,
-    "colony": 34,
-    "streetfighter": 34,
-    "digger": 35,
+    "toystory5": 69,
+    "moana": 69,
+    "minions": 69,
+    "avengersendgame": 15,
+    "reawakenedman": 42,
+    "lookback": 41,
+    "whalefall": 26,
+    "guardiansofthevideogame": 15,
+    "colony": 35,
+    "streetfighter": 35,
+    "digger": 36,
     "chiikawathemoviethesecretofthemermaidisland": 0,
-    "attackontitancrimsonbowandarrow": 6,
-    "chainsawmanthemovierezearc": 1,
-    "fall2deadpoint": 9,
+    "attackontitancrimsonbowandarrow": 7,
+    "chainsawmanthemovierezearc": 2,
+    "fall2deadpoint": 10,
     "dune": 0,
-    "topgunmaverick": 14,
-    "michael": 14,
-    "projecthailmary": 1,
+    "topgunmaverick": 15,
+    "michael": 15,
+    "projecthailmary": 2,
     "thehungergamessunriseonthereaping": 0,
     "lalaland": 0,
     "attackontitanwingsoffreedom": 0,
     "hexed": 0,
     "tristestropiques": 0,
     "detectiveconanfallenangelofthehighway": 0,
-    "heartofthebeast": 7
+    "heartofthebeast": 8
   },
   "prevPremiumRowCount": 209,
   "handledCandidates": {
@@ -135,8 +135,12 @@
       "reason": "dateType이 2(디지털)라 한국 극장 개봉일이 TMDB에서 확정되지 않았음. 규칙상 개봉일을 단정할 수 없어 추가하지 않음. 개봉일이 극장 기준으로 확정되면 다시 검토."
     }
   },
-  "lastRunDate": "2026-12-03",
+  "lastRunDate": "2026-12-04",
   "observedPremiumFormats": {
+    "hope": [
+      "4DX",
+      "IMAX43"
+    ],
     "dune": [
       "DOLBY"
     ],
@@ -149,9 +153,6 @@
     "detectiveconanfallenangelofthehighway": [
       "4DX",
       "SCREENX"
-    ],
-    "hope": [
-      "4DX"
     ],
     "attackontitanwingsoffreedom": [
       "4DX"

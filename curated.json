@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataTimestamp": "2026-12-03T01:42:35+09:00",
+  "dataTimestamp": "2026-12-04T05:59:41+09:00",
   "works": [
     {
       "id": "odyssey",
@@ -18,7 +18,7 @@
         "4DX",
         "DOLBY"
       ],
-      "hook": "1.43:1 풀프레임을 볼 수 있던 국내 유일의 CGV 용산 IMAX 상영은 10월 20일에 끝났어요",
+      "hook": "CGV 용산 IMAX의 1.43:1 상영은 10월 20일에 끝났고, 11월 11일부터 17일까지 CGV 전국 IMAX관에서 재상영했어요",
       "open": null,
       "tmdbId": 1368337,
       "recommendedFormat": "IMAX43"
