@@ -10,7 +10,7 @@
     "premiumFormats": [
       "4DX"
     ],
-    "theaterCount": 44,
+    "theaterCount": 45,
     "firstSeenDate": "2026-11-30"
   },
   {
@@ -31,14 +31,12 @@
     "movieCd": "20269088",
     "kobisNm": "듄: 파트 2 특별판",
     "formats": [
-      "IMAX190",
-      "IMAX43"
+      "IMAX190"
     ],
     "premiumFormats": [
-      "IMAX190",
-      "IMAX43"
+      "IMAX190"
     ],
-    "theaterCount": 26,
+    "theaterCount": 25,
     "firstSeenDate": "2026-11-30"
   }
 ]
