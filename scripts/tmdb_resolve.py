@@ -50,9 +50,9 @@ ScreenX에 걸려 있는 것은 2026년 한국 영화 쪽이다. KOBIS `movieCd`
 
 from __future__ import annotations
 
+import http.client
 import json
 import re
-import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -76,16 +76,43 @@ class TmdbError(RuntimeError):
 
 
 def _get(token: str, path: str) -> dict:
+    """TMDB GET. 실패는 모두 TmdbError 하나로 바꾼다 — 호출한 쪽은 그것만 잡으면 된다.
+
+    응답 본문이 중간에 끊기면 `http.client.IncompleteRead`(HTTPException)가 나는데,
+    2026-12-07 첫 판은 이것을 잡지 않아 사전 점검 전체가 멈췄다(codex 검토에서 재현).
+    HTTPException·OSError(URLError·소켓 타임아웃 포함)·ValueError(JSONDecodeError·
+    UnicodeDecodeError 포함)를 다 받는다. 객체가 아닌 JSON도 오류로 본다.
+    """
     req = urllib.request.Request(
         TMDB + path,
         headers={"Authorization": f"Bearer {token}", "accept": "application/json"},
     )
     try:
         with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
-            return json.loads(r.read())
-    except (urllib.error.URLError, urllib.error.HTTPError, OSError,
-            json.JSONDecodeError) as e:
-        raise TmdbError(f"{path.split('?')[0]}: {e}") from e
+            data = json.loads(r.read())
+    except (http.client.HTTPException, OSError, ValueError) as e:
+        raise TmdbError(f"{path.split('?')[0]}: {type(e).__name__}: {e}") from e
+    if not isinstance(data, dict):
+        raise TmdbError(f"{path.split('?')[0]}: 응답이 JSON 객체가 아님({type(data).__name__})")
+    return _encodable(data)
+
+
+def _encodable(v):
+    """UTF-8로 쓸 수 없는 글자(JSON의 `\\ud800` 같은 고립 서로게이트 — 파서는 받아 준다)를
+    "?"로 바꾼다. 그대로 두면 상태 파일 쓰기·로그 출력에서 UnicodeEncodeError가 난다
+    (codex 2차 검토). 쓰기 쪽(screening.write_json)도 같은 처리를 하지만, 로그 print는 거기를
+    지나지 않으므로 받는 자리에서 한 번 더 정리한다."""
+    if isinstance(v, str):
+        try:
+            v.encode("utf-8")
+            return v
+        except UnicodeEncodeError:
+            return v.encode("utf-8", errors="replace").decode("utf-8")
+    if isinstance(v, list):
+        return [_encodable(x) for x in v]
+    if isinstance(v, dict):
+        return {_encodable(k): _encodable(x) for k, x in v.items()}
+    return v
 
 
 def norm(s: str) -> str:
@@ -192,6 +219,19 @@ def dotted(iso_date: str) -> str:
     return iso_date.replace("-", ".")
 
 
+def english_title(token: str, tmdb_id: int, detail: dict) -> str:
+    """`en` 필드용 영어 제목(대문자 전). 원어가 영어면 원제, 아니면 en-US 제목.
+
+    upcoming.py(개봉 예정작)도 같은 규칙을 쓴다 — work id가 이 값에서 나오므로
+    두 경로가 다르게 만들면 같은 작품이 다른 id로 두 번 들어올 수 있다.
+    """
+    en_title = detail.get("original_title") or ""
+    if (detail.get("original_language") or "") != "en":
+        en_title = (_get(token, f"/movie/{tmdb_id}?language=en-US")
+                    .get("title") or en_title)
+    return en_title
+
+
 def resolve(token: str, candidate: dict) -> dict:
     """후보 하나를 확정한다. 항상 dict를 돌려주고 `status`로 갈린다.
 
@@ -228,10 +268,7 @@ def resolve(token: str, candidate: dict) -> dict:
     try:
         detail = _get(token, f"/movie/{tmdb_id}?language=ko-KR"
                              "&append_to_response=release_dates")
-        en_title = detail.get("original_title") or ""
-        if (detail.get("original_language") or "") != "en":
-            en_title = (_get(token, f"/movie/{tmdb_id}?language=en-US")
-                        .get("title") or en_title)
+        en_title = english_title(token, tmdb_id, detail)
     except TmdbError as e:
         return needs_human(f"TMDB 상세 조회 실패: {e}")
 

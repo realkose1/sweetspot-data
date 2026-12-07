@@ -35,7 +35,10 @@ FORBIDDEN_WORK_BADGES = ("SUPERPLEX", "DOLBYVISION")
 FORMAT_WORDS = (
     ("IMAX", re.compile(r"IMAX|아이맥스", re.IGNORECASE), {"IMAX190", "IMAX43"}),
     ("돌비", re.compile(r"돌비|Dolby", re.IGNORECASE), {"DOLBY"}),
-    ("4DX", re.compile(r"4DX|MX4D", re.IGNORECASE), {"4DX"}),
+    # 단독 "4D"도 4DX다("IMAX와 4D로 동시 개봉"). 첫 판은 4DX·MX4D만 봐서, 근거 부족으로
+    # 4DX 배지를 뺀 개봉 예정작의 그런 hook이 통과했다(2026-12-07 codex 검토).
+    # 앞뒤가 영숫자면 다른 낱말이다(4DX·MX4D는 앞 두 패턴이 잡는다).
+    ("4DX", re.compile(r"4DX|MX4D|(?<![A-Za-z0-9])4D(?![A-Za-z0-9])", re.IGNORECASE), {"4DX"}),
     ("ScreenX", re.compile(r"Screen\s*X|스크린\s*X|스크린엑스", re.IGNORECASE), {"SCREENX"}),
 )
 

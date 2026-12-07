@@ -45,9 +45,11 @@ from __future__ import annotations
 import argparse
 import html
 import json
+import os
 import re
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -425,9 +427,292 @@ def mark_candidate_handled(state: dict, movie_cd: str, action: str,
     handled = state.setdefault("handledCandidates", {})
     handled[str(movie_cd)] = {
         "date": today.isoformat(),
-        "action": action,          # "added" | "rejected"
+        # "added" | "rejected" | "needsHuman" | "mapped"(이미 있는 작품에 자동 매핑)
+        "action": action,
         "reason": reason,
     }
+
+
+# --------------------------------------- kobis_movies.json 쓰기 · 이슈 파일 (공용)
+#
+# 둘 다 원래 daily_curation.py에 있었다. 2026-12-07에 이리로 옮겼다 — 자동 매핑이
+# Claude 단계가 돌지 않는 날에도(precheck.py) 일어나야 하는데, daily_curation.py는
+# anthropic SDK를 import하므로 SDK가 깔리지 않는 날의 무료 단계가 가져다 쓸 수 없다.
+
+def add_movie_mapping(work_id: str, movie_cd: str, kobis_nm: str,
+                      note: str = None) -> None:
+    """`kobis_movies.json`에 workId → movieCd를 넣는다 (계약 "파일 2").
+
+    curated.json에 작품만 넣고 여기를 빼먹으면 이 모듈이 그 movieCd를 계속
+    "작품이 아닌 후보"로 보고 매일 다시 제안한다. 추가와 매핑은 한 트랜잭션.
+    """
+    doc = json.loads(MOVIES_MAP.read_text(encoding="utf-8"))
+    entry = {"movieCd": str(movie_cd), "kobisNm": kobis_nm}
+    if note:
+        entry["note"] = note
+    doc.setdefault("works", {})[work_id] = entry
+    write_json(MOVIES_MAP, doc)
+
+
+def record_changes(entries: list, checked_at: str) -> None:
+    """이슈로 만들 변경을 `screening_changes.json`에 **덧붙인다**.
+
+    이 모듈이 먼저 돌아 은퇴를 여기에 적으므로 덮어쓰면 안 된다. 워크플로우는
+    이 파일 하나만 보고 이슈를 연다 (계약 "봇 동작" 4).
+    """
+    if not entries:
+        return
+    payload = {"generatedAt": checked_at, "changes": []}
+    if CHANGES.exists():
+        try:
+            existing = json.loads(CHANGES.read_text(encoding="utf-8"))
+            payload["changes"] = existing.get("changes") or []
+        except (json.JSONDecodeError, AttributeError):
+            pass
+    payload["changes"].extend(entries)
+    write_json(CHANGES, payload)
+
+
+# --------------------------------------- 이미 있는 작품에 자동 매핑 (2026-12-07~)
+#
+# 개봉 예정작은 KOBIS에 뜨기 전에 피드에 들어온다(손으로, 또는 upcoming.py 경로로).
+# 그때는 movieCd가 없어 kobis_movies.json에 매핑을 넣을 수 없다. 개봉 이틀 전 그
+# 작품이 KOBIS 특수관 편성에 뜨면 이 모듈은 그것을 "새 작품 후보"로 올리고, 그대로
+# 두면 모델이 같은 작품을 또 추가하려다 거절당하기를 반복하는 동안 screening.json에는
+# 그 작품의 상영관이 비고, 비어 있는 실행이 은퇴 카운터를 올린다.
+#
+# 후보를 TMDB로 확정한 tmdbId가 이미 curated.json에 있으면 그건 새 작품이 아니라
+# 매핑이 빠진 작품이다 — 모델에게 넘기지 않고 여기서 매핑한다. 다만 매핑은 한 번
+# 들어가면 영구적이라(그 movieCd의 상영이 계속 그 작품으로 잡힌다) tmdbId 일치 하나로는
+# 부족하다. tmdb_resolve는 정확히 일치하는 제목이 한 건이면 연도를 보지 않고 고르므로
+# 동명이작을 잘못 고를 수 있다 — screening_state.json에는 2026년 《폭설》 후보에 2024년
+# 다른 작품의 id가 붙었던 기록이 있다(codex 검토). 그래서 아래를 **모두** 만족할 때만
+# 자동으로 하고, 하나라도 어긋나면 사람에게 넘긴다(needsHuman):
+#
+#   - tmdbId 일치
+#   - 제목: KOBIS 제목(접미사·특가 접두를 뗀 것)과 작품 title을 문장부호·공백을 지우고
+#     비교해 같거나 한쪽이 다른 쪽을 포함
+#   - 작품 date가 오늘 -AUTOMAP_PAST_DAYS ~ +개봉 예정 창 안 (지금 개봉하는 작품만)
+#   - movieCd 앞 네 자리(KOBIS 등록연도)가 작품 개봉연도 -3 ~ +1
+#     (tmdb_resolve 머리말의 실측: 등록이 개봉보다 0~3년 앞선다)
+#   - 그 movieCd가 kobis_movies.json의 **다른** 작품에도, ignore에도 없음. 수집이 실패한
+#     날에는 어제 후보 파일을 읽으므로, 그 사이 사람이 손으로 넣은 매핑·영구 제외를
+#     오래된 후보가 덮어쓸 수 있다.
+#
+# 그 작품이 이미 **다른** movieCd로 매핑돼 있어도 사람에게 넘긴다(특별판·재개봉 행사가
+# 따로 등록된 경우 — kobis_movies.json은 작품당 movieCd 하나다).
+
+AUTOMAP_PAST_DAYS = 60
+AUTOMAP_REG_YEAR_WINDOW = (-3, 1)      # 등록연도 - 개봉연도
+AUTOMAP_DEFAULT_HORIZON_DAYS = 60      # upcoming.DEFAULT_HORIZON_DAYS와 같은 값(순환 import 회피)
+_TITLE_NONWORD_RE = re.compile(r"[\W_]+")
+
+
+def title_key(s: str) -> str:
+    """제목 비교용 — NFKC, 대소문자 무시, 공백·따옴표·콜론·가운뎃점 등 문장부호를 모두 지운다."""
+    return _TITLE_NONWORD_RE.sub("", unicodedata.normalize("NFKC", s or "").casefold())
+
+
+def _titles_agree(kobis_nm: str, work_title: str) -> bool:
+    a = title_key(clean_title(kobis_nm or "")[0])
+    b = title_key(work_title or "")
+    if not a or not b:
+        return False
+    if a == b:
+        return True
+    short, long_ = sorted((a, b), key=len)
+    return len(short) >= 2 and short in long_
+
+
+def automap_problem(cand: dict, work: dict, today, horizon_days: int,
+                    owner_of_cd: dict, ignore: set) -> str | None:
+    """tmdbId가 같은 후보·작품 한 쌍을 자동 매핑해도 되나. 되면 None, 아니면 사유 (순수 함수)."""
+    movie_cd = str(cand.get("movieCd") or "")
+    wid = work.get("id")
+    if not _titles_agree(cand.get("kobisNm") or "", work.get("title") or ""):
+        return (f"KOBIS 제목 {cand.get('kobisNm')!r}과 작품 제목 {work.get('title')!r}이 다름 "
+                f"— tmdbId만 같음(동명이작 오인식일 수 있음)")
+    release = parse_curated_date(work.get("date"))
+    if release is None:
+        return f"{wid}의 개봉일(date)이 없음 — 지금 개봉하는 작품인지 모름"
+    lo = today - timedelta(days=AUTOMAP_PAST_DAYS)
+    hi = today + timedelta(days=horizon_days)
+    if not (lo <= release <= hi):
+        return (f"{wid}의 개봉일 {work.get('date')}이 자동 매핑 창({lo.isoformat()}~{hi.isoformat()}) "
+                f"밖 — 오래된 작품의 특별 상영이거나 오인식")
+    head = movie_cd[:4]
+    if not head.isdigit():
+        return f"movieCd {movie_cd!r}에서 등록연도를 읽을 수 없음"
+    gap = int(head) - release.year
+    if not (AUTOMAP_REG_YEAR_WINDOW[0] <= gap <= AUTOMAP_REG_YEAR_WINDOW[1]):
+        return (f"movieCd 등록연도 {head}와 작품 개봉연도 {release.year}의 차이 {gap:+d}가 "
+                f"{AUTOMAP_REG_YEAR_WINDOW[0]}~+{AUTOMAP_REG_YEAR_WINDOW[1]} 밖")
+    if movie_cd in ignore:
+        return f"movieCd {movie_cd}가 kobis_movies.json ignore(영구 제외)에 있음"
+    owner = owner_of_cd.get(movie_cd)
+    if owner and owner != wid:
+        return f"movieCd {movie_cd}가 이미 다른 작품 {owner}에 매핑됨"
+    return None
+
+
+def known_work_mappings(resolved: list, works: list, movies_map: dict, today=None,
+                        horizon_days: int = AUTOMAP_DEFAULT_HORIZON_DAYS) -> tuple:
+    """TMDB로 확정한 후보를 가른다 (순수 함수).
+
+    반환 (to_map, conflicts, rest, already):
+      to_map    [(후보, workId)] — 위 조건을 모두 만족. 자동 매핑 대상.
+      conflicts [(후보, workId, 이유)] — 사람이 골라야 하는 것.
+      rest      [후보] — 피드에 없는 작품. 기존대로 모델에게 간다.
+      already   [(후보, workId)] — 이미 그 작품에 그 movieCd로 매핑돼 있음(오래된 후보
+                파일). 할 일이 없다 — 모델에게도 사람에게도 넘기지 않는다.
+    `today`가 None이면 날짜·연도 조건을 건너뛴다(단위 시험 전용).
+    """
+    by_tmdb: dict = {}
+    works_by_id = {}
+    for w in works:
+        tid = w.get("tmdbId")
+        works_by_id[w.get("id")] = w
+        if isinstance(tid, int) and not isinstance(tid, bool):
+            by_tmdb.setdefault(tid, []).append(w["id"])
+    mapped = movies_map.get("works") or {}
+    owner_of_cd = {str((spec or {}).get("movieCd")): wid for wid, spec in mapped.items()
+                   if isinstance(spec, dict)}
+    ignore = {str(cd) for cd in (movies_map.get("ignore") or {})}
+
+    hits, rest = [], []
+    for r in resolved:
+        ids = by_tmdb.get(r.get("tmdbId"))
+        (hits if ids else rest).append((r, ids))
+    rest = [r for r, _ in rest]
+
+    # 같은 실행에서 두 후보가 같은 작품으로 확정되면 둘 다 사람에게 넘긴다.
+    # 어느 쪽이 본편인지 순서로 정하지 않는다.
+    claims: dict = {}
+    for r, ids in hits:
+        if len(ids) == 1:
+            claims.setdefault(ids[0], []).append(str(r["movieCd"]))
+
+    to_map, conflicts, already = [], [], []
+    for r, ids in hits:
+        movie_cd = str(r["movieCd"])
+        if len(ids) > 1:
+            conflicts.append((r, ids[0], f"tmdbId {r['tmdbId']} 작품이 피드에 {len(ids)}개 "
+                                         f"({', '.join(ids)}) — 어느 쪽에 매핑할지 모름"))
+            continue
+        wid = ids[0]
+        existing = mapped.get(wid)
+        if existing and str(existing.get("movieCd")) == movie_cd:
+            already.append((r, wid))
+            continue
+        if existing:
+            conflicts.append((r, wid, f"{wid}(tmdbId {r['tmdbId']})는 이미 movieCd "
+                                      f"{existing.get('movieCd')}({existing.get('kobisNm')})로 "
+                                      f"매핑됨 — 두 번째 movieCd {movie_cd}로 덮어쓰지 않는다"))
+            continue
+        if len(claims.get(wid, [])) > 1:
+            conflicts.append((r, wid, f"같은 작품({wid})으로 확정된 후보가 여럿 "
+                                      f"({', '.join(claims[wid])}) — 어느 쪽이 본편인지 모름"))
+            continue
+        if today is not None:
+            why = automap_problem(r, works_by_id[wid], today, horizon_days, owner_of_cd, ignore)
+            if why:
+                conflicts.append((r, wid, f"자동 매핑 조건 불충족: {why}"))
+                continue
+        to_map.append((r, wid))
+    return to_map, conflicts, rest, already
+
+
+def undo_todays_retirement(work: dict, state: dict, today, log=print) -> bool:
+    """오늘 실행이 막 은퇴시킨 작품이면 되돌린다. 되돌렸으면 True.
+
+    자동 매핑이 생기기 전에는 KOBIS 편성이 그 작품으로 잡히지 않으니, 개봉 후 빈 실행이
+    쌓이다가 **편성이 처음 KOBIS에 뜬 바로 그날** 세 번째 빈 실행으로 은퇴할 수 있다.
+    그 편성은 후보로만 들어가고, 뒤이은 자동 매핑이 성공해도 다음 날 관측은 카운터만
+    0으로 돌릴 뿐 premiumEnd는 남는다(codex 검토에서 재현). 그래서 매핑할 때, 그 작품의
+    premiumEnd가 **오늘** screening.py가 쓴 은퇴(screening_changes.json의 retirement,
+    같은 값)이면 지우고 스트릭을 0으로 돌린다. 은퇴 이슈 항목도 뺀다.
+
+    오늘 은퇴가 아니면 손대지 않는다 — 은퇴 규칙(3일 연속 빈 실행)은 2026-11-18 오너
+    결정으로 그대로 둔다. curated.json 저장은 호출한 쪽 몫이다.
+    """
+    wid = work.get("id")
+    end = work.get("premiumEnd")
+    if not end or not CHANGES.exists():
+        return False
+    try:
+        doc = json.loads(CHANGES.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return False
+    if not isinstance(doc, dict) or not str(doc.get("generatedAt") or "").startswith(today.isoformat()):
+        return False
+    changes = doc.get("changes") if isinstance(doc.get("changes"), list) else []
+    hit = [c for c in changes
+           if isinstance(c, dict) and c.get("kind") == "retirement"
+           and c.get("workId") == wid and c.get("value") == end]
+    if not hit:
+        return False
+    work["premiumEnd"] = None
+    state.setdefault("noPremiumStreak", {})[wid] = 0
+    state.setdefault("noPremiumSince", {}).pop(wid, None)
+    doc["changes"] = [c for c in changes if c not in hit]
+    if doc["changes"]:
+        write_json(CHANGES, doc)
+    else:
+        CHANGES.unlink()
+    log(f"오늘 은퇴 되돌림: {wid}.premiumEnd {end} → null (자동 매핑으로 KOBIS 편성이 이 작품으로 잡힘)")
+    return True
+
+
+def automap_known_works(resolved: list, works: list, state: dict, today,
+                        offerable_cds: set = None, log=print,
+                        horizon_days: int = AUTOMAP_DEFAULT_HORIZON_DAYS) -> tuple:
+    """`known_work_mappings`의 판정을 적용한다. precheck.py·daily_curation.py 공용.
+
+    - to_map → kobis_movies.json에 매핑 + 처리 기록 "mapped". 다음 실행부터
+      이 모듈이 그 작품의 상영관을 잡고, 처리 기록은 main()이 지운다. 그 작품이
+      오늘 막 은퇴했으면 되돌린다(undo_todays_retirement — `works`의 작품 dict를 고친다).
+    - already → 처리 기록 "mapped"만(오래된 후보 파일). 매핑 파일은 그대로 둔다.
+    - conflicts → 처리 기록 "needsHuman" + "후보 확인 필요" 이슈 항목.
+      `offerable_cds`가 주어지면 그 안의 후보만 — 이미 처리 기록 창 안에 있는
+      후보로 같은 이슈를 매일 다시 만들지 않는다.
+
+    반환 (매핑한 movieCd 집합, 사람에게 넘긴 movieCd 집합, 나머지 후보, 이슈 항목,
+    은퇴를 되돌린 workId 집합). 은퇴를 되돌렸으면 호출한 쪽이 curated.json을 저장해야
+    한다. 상태 파일 저장도 호출한 쪽 몫이다.
+    """
+    movies_map = json.loads(MOVIES_MAP.read_text(encoding="utf-8"))
+    to_map, conflicts, rest, already = known_work_mappings(
+        resolved, works, movies_map, today, horizon_days)
+    works_by_id = {w.get("id"): w for w in works}
+    mapped_cds, human_cds, issues, reverted = set(), set(), [], set()
+    for r, wid in to_map:
+        movie_cd = str(r["movieCd"])
+        note = f"{today.isoformat()} 자동 매핑 — 후보의 TMDB 확정값 tmdbId {r['tmdbId']}가 이 작품과 같음"
+        add_movie_mapping(wid, movie_cd, r.get("kobisNm") or "", note)
+        mark_candidate_handled(state, movie_cd, "mapped",
+                               f"{wid}에 자동 매핑 (tmdbId {r['tmdbId']})", today)
+        mapped_cds.add(movie_cd)
+        log(f"자동 매핑: {movie_cd} {r.get('kobisNm')} → {wid} (tmdbId {r['tmdbId']})")
+        if undo_todays_retirement(works_by_id[wid], state, today, log):
+            reverted.add(wid)
+    for r, wid in already:
+        movie_cd = str(r["movieCd"])
+        mark_candidate_handled(state, movie_cd, "mapped", f"이미 {wid}에 매핑돼 있음", today)
+        mapped_cds.add(movie_cd)
+    for r, wid, why in conflicts:
+        movie_cd = str(r["movieCd"])
+        human_cds.add(movie_cd)
+        if offerable_cds is not None and movie_cd not in offerable_cds:
+            continue
+        mark_candidate_handled(state, movie_cd, "needsHuman", why, today)
+        issues.append({
+            "kind": "needsHuman", "movieCd": movie_cd, "kobisNm": r.get("kobisNm"),
+            "reason": why,
+            "candidates": [{"tmdbId": r.get("tmdbId"), "title": r.get("koTitle"),
+                            "workId": wid}],
+        })
+        log(f"::warning::자동 매핑 보류 {movie_cd} {r.get('kobisNm')} — {why}")
+    return mapped_cds, human_cds, rest, issues, reverted
 
 
 # ---------------------------------------------------------------- 입력 로딩
@@ -687,6 +972,18 @@ def update_state_and_retire(works: dict, curated: dict, state: dict,
     있는 것을 처음 본 날"이라 실제로 비기 시작한 날보다 하루 늦다. 그마저도 없는
     레거시 상태(스트릭은 있는데 noPremiumSince가 없던 시절 데이터)는
     `PIPELINE_START_DATE`로 떨어진다.
+
+    **개봉일이 오늘보다 뒤인 작품은 카운터를 쌓지 않는다**(배지 없는 작품처럼 지운다).
+    2026-12-07까지는 은퇴만 건너뛰고 스트릭과 noPremiumSince는 개봉 전에도 쌓았다.
+    KOBIS 창은 개봉 이틀 전부터만 보이므로 개봉 전 작품은 거의 매일 "빈 실행"이고,
+    그러면 개봉일에 스트릭이 이미 임계값을 넘어 있어 개봉 직후 하루만 관측이
+    비어도(매핑 지연 등) 곧장 은퇴했다. 그때 premiumEnd는 개봉 전 noPremiumSince의
+    전날 — **개봉일보다 이른 날짜**가 됐다(fall2deadpoint: 개봉 11.11, premiumEnd
+    11.08). 개봉 예정작을 미리 피드에 넣기 시작하면서(upcoming.py) 이 경로가 흔해져
+    고쳤다. 개봉일이 없는 작품은 예전 그대로 센다. 같은 이유로 은퇴일은 개봉일보다
+    이르지 않게 올린다(아래 주석). fall2deadpoint의 11.08은 손으로 11.22(봇 규칙상
+    은퇴일 = lastPremiumSeen)로 고쳤다. 같은 날 재실행 분기도 미개봉작 카운터는 지운다.
+    자동 매핑이 오늘 막 은퇴시킨 작품을 되돌리는 것은 undo_todays_retirement.
     """
     last_seen = state.setdefault("lastPremiumSeen", {})
     streak = state.setdefault("noPremiumStreak", {})
@@ -695,6 +992,15 @@ def update_state_and_retire(works: dict, curated: dict, state: dict,
     today_iso = today.isoformat()
     if state.get("lastRunDate") == today_iso:
         print(f"같은 날 재실행 — 은퇴 카운터 유지 (lastRunDate {today_iso})")
+        # 미개봉작 카운터는 여기서도 지운다. 이 수정 전 코드가 오늘 먼저 돌아 미개봉작에
+        # 스트릭을 남긴 뒤 같은 날 새 코드로 재실행하면, 아래 초기화 분기에 닿기 전에
+        # 돌아가 그 스트릭이 남고 다음 날 첫 빈 실행에서 바로 은퇴한다(codex 검토).
+        # "미개봉작은 세지 않는다"를 다시 적용할 뿐이라 하루 두 번 세는 문제와는 무관하다.
+        for work in curated["works"]:
+            release = parse_curated_date(work.get("date"))
+            if release and release > today:
+                streak.pop(work["id"], None)
+                since.pop(work["id"], None)
         state["prevPremiumRowCount"] = premium_rows_today
         return changes
 
@@ -710,7 +1016,10 @@ def update_state_and_retire(works: dict, curated: dict, state: dict,
 
     for work in curated["works"]:
         work_id = work["id"]
-        if not has_premium_badges(work):
+        release = parse_curated_date(work.get("date"))
+        # 배지 없는 작품과 미개봉작은 셀 것이 없다. 미개봉작의 빈 실행은 "프리미엄
+        # 상영이 끝났다"가 아니라 "아직 KOBIS 창에 안 들어왔다"는 뜻이다(docstring).
+        if not has_premium_badges(work) or (release and release > today):
             streak.pop(work_id, None)
             since.pop(work_id, None)
             continue
@@ -725,9 +1034,6 @@ def update_state_and_retire(works: dict, curated: dict, state: dict,
 
         if streak[work_id] < RETIRE_AFTER_EMPTY_RUNS or work.get("premiumEnd"):
             continue
-        release = parse_curated_date(work.get("date"))
-        if release and release > today:
-            continue          # 미개봉작은 은퇴시키지 않는다
 
         end = last_seen.get(work_id)
         if end:
@@ -737,6 +1043,12 @@ def update_state_and_retire(works: dict, curated: dict, state: dict,
             since_date = parse_iso(since_iso) if since_iso else None
             end_date = (since_date - timedelta(days=1)) if since_date else \
                 parse_iso(PIPELINE_START_DATE)
+        # 개봉일 전으로는 끝나지 않는다. 위 수정 뒤에도 개봉 후 한 번도 관측되지 않은
+        # 채(매핑이 끝내 안 생긴 경우) 은퇴하면 since 전날 = 개봉 전날이 되고, 개봉 전
+        # 시사 상영만 잡힌 작품은 lastPremiumSeen이 개봉 전이다. 둘 다 "개봉 전에
+        # 끝났다"는 말이 되므로 개봉일로 올린다. 개봉일이 없는 작품은 그대로.
+        if release and end_date < release:
+            end_date = release
         work["premiumEnd"] = dotted(end_date.isoformat())
         changes.append({
             "kind": "retirement",
@@ -754,9 +1066,24 @@ def update_state_and_retire(works: dict, curated: dict, state: dict,
 
 # ---------------------------------------------------------------- 쓰기
 
-def write_json(path: Path, payload) -> None:
-    path.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n",
-                    encoding="utf-8")
+def write_json(path: Path, payload, sort_keys: bool = False) -> None:
+    """JSON 파일을 안전하게 바꿔 쓴다. 이 저장소의 모든 상태·발행 JSON이 이걸 쓴다.
+
+    직렬화와 UTF-8 인코딩을 **먼저 바이트로 끝낸 뒤** 같은 폴더의 임시 파일에 쓰고
+    os.replace로 바꿔 넣는다. 첫 판의 `write_text`는 파일을 먼저 비운 뒤 인코딩했기
+    때문에, TMDB 제목에 섞인 고립 서로게이트(JSON 파서는 받아 준다) 하나로 인코딩이
+    실패하면 빈 상태 파일이 남아 그대로 커밋될 수 있었다(codex 2차 검토). 인코딩할 수
+    없는 글자는 "?"로 바꿔 쓴다(errors="replace") — 항목을 통째로 잃는 것보다 낫다.
+    """
+    text = json.dumps(payload, ensure_ascii=False, indent=2, sort_keys=sort_keys) + "\n"
+    data = text.encode("utf-8", errors="replace")
+    tmp = path.with_name(f".{path.name}.tmp")
+    try:
+        tmp.write_bytes(data)
+        os.replace(tmp, path)
+    finally:
+        if tmp.exists():
+            tmp.unlink()
 
 
 def main(argv=None) -> int:
