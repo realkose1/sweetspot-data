@@ -614,6 +614,49 @@
       "tmdbId": 1263337,
       "recommendedFormat": "4DX",
       "premiumEnd": "2026.11.24"
+    },
+    {
+      "id": "duneparthree",
+      "title": "듄: 파트 3",
+      "en": "DUNE: PART THREE",
+      "pc1": "#4a3016",
+      "pc2": "#120b05",
+      "date": "2026.12.16",
+      "run": null,
+      "genre": "SF · 모험",
+      "meta": "2026.12.16 개봉 · SF/모험",
+      "badges": [
+        "IMAX43",
+        "IMAX190",
+        "DOLBY",
+        "4DX"
+      ],
+      "hook": "드니 빌뇌브 감독이 상당 부분을 IMAX 필름 카메라로 찍었고, 국내 IMAX 상영관을 선점했어요",
+      "open": "예매 진행 중",
+      "tmdbId": 1170608,
+      "recommendedFormat": "IMAX43",
+      "premiumEnd": null
+    },
+    {
+      "id": "avengersdoomsday",
+      "title": "어벤져스: 둠스데이",
+      "en": "AVENGERS: DOOMSDAY",
+      "pc1": "#1e3a2c",
+      "pc2": "#070e0a",
+      "date": "2026.12.16",
+      "run": null,
+      "genre": "SF · 액션 · 모험",
+      "meta": "2026.12.16 개봉 · SF/액션",
+      "badges": [
+        "DOLBY",
+        "4DX",
+        "SCREENX"
+      ],
+      "hook": "12월 16일 한국에서 전 세계 최초로 개봉해요",
+      "open": "예매 진행 중",
+      "tmdbId": 1003596,
+      "recommendedFormat": "DOLBY",
+      "premiumEnd": null
     }
   ],
   "halls": [
