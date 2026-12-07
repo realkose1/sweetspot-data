@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataTimestamp": "2026-12-06T11:15:12+09:00",
+  "dataTimestamp": "2026-12-07T11:26:42+09:00",
   "works": [
     {
       "id": "odyssey",
@@ -470,7 +470,8 @@
       "meta": "2026.03.18 개봉 · 157분 · SF/모험",
       "badges": [
         "DOLBY",
-        "4DX"
+        "4DX",
+        "SCREENX"
       ],
       "hook": "감독들이 안내한 상영 포맷 기준으로 돌비 시네마에서는 2.0:1 화면비로 상영해요",
       "open": null,

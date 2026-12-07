@@ -10,7 +10,7 @@
     "premiumFormats": [
       "4DX"
     ],
-    "theaterCount": 45,
+    "theaterCount": 48,
     "firstSeenDate": "2026-11-30"
   },
   {
@@ -28,15 +28,54 @@
     "firstSeenDate": "2026-11-16"
   },
   {
+    "movieCd": "20258001",
+    "kobisNm": "지드래곤 인 시네마 [위버맨쉬]",
+    "formats": [
+      "4DX"
+    ],
+    "premiumFormats": [
+      "4DX"
+    ],
+    "theaterCount": 36,
+    "firstSeenDate": "2026-12-07"
+  },
+  {
     "movieCd": "20269088",
     "kobisNm": "듄: 파트 2 특별판",
+    "formats": [
+      "IMAX190",
+      "IMAX43"
+    ],
+    "premiumFormats": [
+      "IMAX190",
+      "IMAX43"
+    ],
+    "theaterCount": 26,
+    "firstSeenDate": "2026-11-30"
+  },
+  {
+    "movieCd": "20236295",
+    "kobisNm": "듄: 파트2",
+    "formats": [
+      "DOLBY",
+      "DOLBYVISION"
+    ],
+    "premiumFormats": [
+      "DOLBY"
+    ],
+    "theaterCount": 14,
+    "firstSeenDate": "2026-12-07"
+  },
+  {
+    "movieCd": "20268502",
+    "kobisNm": "클리프 부스의 더 뻔뻔한 모험",
     "formats": [
       "IMAX190"
     ],
     "premiumFormats": [
       "IMAX190"
     ],
-    "theaterCount": 25,
-    "firstSeenDate": "2026-11-30"
+    "theaterCount": 13,
+    "firstSeenDate": "2026-12-07"
   }
 ]

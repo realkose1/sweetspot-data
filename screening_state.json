@@ -2,12 +2,15 @@
   "candidateFirstSeen": {
     "20268264": "2026-11-16",
     "20269088": "2026-11-30",
-    "20247221": "2026-11-30"
+    "20247221": "2026-11-30",
+    "20268502": "2026-12-07",
+    "20236295": "2026-12-07",
+    "20258001": "2026-12-07"
   },
   "lastPremiumSeen": {
-    "odyssey": "2026-12-08",
-    "spiderman": "2026-10-06",
-    "hope": "2026-12-08",
+    "odyssey": "2026-12-09",
+    "spiderman": "2026-12-09",
+    "hope": "2026-12-09",
     "avengersendgame": "2026-11-17",
     "reawakenedman": "2026-10-19",
     "lookback": "2026-10-20",
@@ -23,46 +26,46 @@
     "dune": "2026-12-08",
     "topgunmaverick": "2026-11-17",
     "michael": "2026-11-17",
-    "thehungergamessunriseonthereaping": "2026-12-08",
-    "projecthailmary": "2026-12-01",
-    "lalaland": "2026-12-08",
-    "attackontitanwingsoffreedom": "2026-12-06",
-    "hexed": "2026-12-08",
-    "tristestropiques": "2026-12-08",
+    "thehungergamessunriseonthereaping": "2026-12-09",
+    "projecthailmary": "2026-12-09",
+    "lalaland": "2026-12-09",
+    "attackontitanwingsoffreedom": "2026-12-09",
+    "hexed": "2026-12-09",
+    "tristestropiques": "2026-12-09",
     "detectiveconanfallenangelofthehighway": "2026-12-08"
   },
   "noPremiumStreak": {
     "odyssey": 0,
-    "spiderman": 57,
+    "spiderman": 0,
     "hope": 0,
-    "toystory5": 71,
-    "moana": 71,
-    "minions": 71,
-    "avengersendgame": 17,
-    "reawakenedman": 44,
-    "lookback": 43,
-    "whalefall": 28,
-    "guardiansofthevideogame": 17,
-    "colony": 37,
-    "streetfighter": 37,
-    "digger": 38,
+    "toystory5": 72,
+    "moana": 72,
+    "minions": 72,
+    "avengersendgame": 18,
+    "reawakenedman": 45,
+    "lookback": 44,
+    "whalefall": 29,
+    "guardiansofthevideogame": 18,
+    "colony": 38,
+    "streetfighter": 38,
+    "digger": 39,
     "chiikawathemoviethesecretofthemermaidisland": 0,
-    "attackontitancrimsonbowandarrow": 9,
-    "chainsawmanthemovierezearc": 4,
-    "fall2deadpoint": 12,
+    "attackontitancrimsonbowandarrow": 10,
+    "chainsawmanthemovierezearc": 5,
+    "fall2deadpoint": 13,
     "dune": 0,
-    "topgunmaverick": 17,
-    "michael": 17,
-    "projecthailmary": 4,
+    "topgunmaverick": 18,
+    "michael": 18,
+    "projecthailmary": 0,
     "thehungergamessunriseonthereaping": 0,
     "lalaland": 0,
     "attackontitanwingsoffreedom": 0,
     "hexed": 0,
     "tristestropiques": 0,
     "detectiveconanfallenangelofthehighway": 0,
-    "heartofthebeast": 10
+    "heartofthebeast": 11
   },
-  "prevPremiumRowCount": 199,
+  "prevPremiumRowCount": 208,
   "handledCandidates": {
     "20241110": {
       "date": "2026-09-21",
@@ -115,17 +118,17 @@
       "reason": "하이라이트 콘서트 실황(장르: 다큐멘터리·음악). 이 앱의 대상인 영화가 아니라 콘서트 실황이라 추가하지 않음."
     },
     "20247221": {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "action": "rejected",
-      "reason": "KOBIS의 '폭설'(4DX, 34개 극장)은 2026.11.18 개봉한 김윤석·구교환 주연 미스터리 스릴러(약 89분)인데, 후보에 붙은 TMDB 값(tmdbId 1104331, 2024.10.23, 77분, 드라마·로맨스)은 다른 작품의 것으로 보임. tmdbId·date·run·genre는 그대로 옮겨야 하고 검증기도 그 값만 허용하므로, 추가하면 meta·장르·상영시간이 모두 틀린 채 발행됨. 올바른 TMDB ID 확인 후 사람이 다시 등록 필요."
+      "reason": "TMDB 확정값(2024.10.23 개봉, 77분, 드라마·로맨스)이 이번 4DX 편성 작품과 다른 영화로 보임. CGV 페이지와 쇼박스 배급 보도상 4DX로 상영되는 '폭설'은 2026.11.18 개봉 미스터리 드라마(김윤석·구교환). 확정값을 그대로 옮기면 meta의 개봉일·장르가 틀려지므로 추가하지 않음. 올바른 tmdbId로 사람이 재매칭 필요."
     },
     "20268264": {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "action": "needsHuman",
       "reason": "제목이 정확히 일치하는 TMDB 항목이 없음 (검색어 '임영웅ㅣ아임 히어로 더 스타디움 2')"
     },
     "20269088": {
-      "date": "2026-11-30",
+      "date": "2026-12-07",
       "action": "needsHuman",
       "reason": "제목이 정확히 일치하는 TMDB 항목이 없음 (검색어 '듄: 파트 2 특별판')"
     },
@@ -133,9 +136,19 @@
       "date": "2026-12-01",
       "action": "rejected",
       "reason": "dateType이 2(디지털)라 한국 극장 개봉일이 TMDB에서 확정되지 않았음. 규칙상 개봉일을 단정할 수 없어 추가하지 않음. 개봉일이 극장 기준으로 확정되면 다시 검토."
+    },
+    "20236295": {
+      "date": "2026-12-07",
+      "action": "needsHuman",
+      "reason": "제목이 정확히 일치하는 TMDB 항목이 없음 (검색어 '듄: 파트2')"
+    },
+    "20258001": {
+      "date": "2026-12-07",
+      "action": "rejected",
+      "reason": "월드투어 콘서트 실황 영화(다큐멘터리·음악)라서 앱 대상이 아님."
     }
   },
-  "lastRunDate": "2026-12-06",
+  "lastRunDate": "2026-12-07",
   "observedPremiumFormats": {
     "hope": [
       "4DX",
@@ -144,20 +157,28 @@
     "dune": [
       "DOLBY"
     ],
+    "odyssey": [
+      "4DX"
+    ],
     "thehungergamessunriseonthereaping": [
       "4DX"
     ],
-    "detectiveconanfallenangelofthehighway": [
-      "4DX",
+    "projecthailmary": [
       "SCREENX"
     ],
-    "attackontitanwingsoffreedom": [
-      "4DX"
+    "spiderman": [
+      "SCREENX"
     ],
     "hexed": [
       "4DX"
     ],
     "tristestropiques": [
+      "4DX"
+    ],
+    "detectiveconanfallenangelofthehighway": [
+      "SCREENX"
+    ],
+    "attackontitanwingsoffreedom": [
       "4DX"
     ]
   },
@@ -165,7 +186,6 @@
     "toystory5": "2026-09-21",
     "moana": "2026-09-21",
     "minions": "2026-09-21",
-    "spiderman": "2026-10-07",
     "reawakenedman": "2026-10-20",
     "lookback": "2026-10-21",
     "digger": "2026-10-26",
@@ -179,7 +199,6 @@
     "fall2deadpoint": "2026-11-23",
     "heartofthebeast": "2026-11-25",
     "attackontitancrimsonbowandarrow": "2026-11-27",
-    "chainsawmanthemovierezearc": "2026-12-03",
-    "projecthailmary": "2026-12-03"
+    "chainsawmanthemovierezearc": "2026-12-03"
   }
 }
