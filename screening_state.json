@@ -8,9 +8,9 @@
     "20258001": "2026-12-07"
   },
   "lastPremiumSeen": {
-    "odyssey": "2026-12-09",
-    "spiderman": "2026-12-09",
-    "hope": "2026-12-09",
+    "odyssey": "2026-12-10",
+    "spiderman": "2026-12-10",
+    "hope": "2026-12-10",
     "avengersendgame": "2026-11-17",
     "reawakenedman": "2026-10-19",
     "lookback": "2026-10-20",
@@ -26,36 +26,36 @@
     "dune": "2026-12-08",
     "topgunmaverick": "2026-11-17",
     "michael": "2026-11-17",
-    "thehungergamessunriseonthereaping": "2026-12-09",
-    "projecthailmary": "2026-12-09",
-    "lalaland": "2026-12-09",
-    "attackontitanwingsoffreedom": "2026-12-09",
-    "hexed": "2026-12-09",
-    "tristestropiques": "2026-12-09",
+    "thehungergamessunriseonthereaping": "2026-12-10",
+    "projecthailmary": "2026-12-10",
+    "lalaland": "2026-12-10",
+    "attackontitanwingsoffreedom": "2026-12-10",
+    "hexed": "2026-12-10",
+    "tristestropiques": "2026-12-10",
     "detectiveconanfallenangelofthehighway": "2026-12-08"
   },
   "noPremiumStreak": {
     "odyssey": 0,
     "spiderman": 0,
     "hope": 0,
-    "toystory5": 72,
-    "moana": 72,
-    "minions": 72,
-    "avengersendgame": 18,
-    "reawakenedman": 45,
-    "lookback": 44,
-    "whalefall": 29,
-    "guardiansofthevideogame": 18,
-    "colony": 38,
-    "streetfighter": 38,
-    "digger": 39,
+    "toystory5": 73,
+    "moana": 73,
+    "minions": 73,
+    "avengersendgame": 19,
+    "reawakenedman": 46,
+    "lookback": 45,
+    "whalefall": 30,
+    "guardiansofthevideogame": 19,
+    "colony": 39,
+    "streetfighter": 39,
+    "digger": 40,
     "chiikawathemoviethesecretofthemermaidisland": 0,
-    "attackontitancrimsonbowandarrow": 10,
-    "chainsawmanthemovierezearc": 5,
-    "fall2deadpoint": 13,
+    "attackontitancrimsonbowandarrow": 11,
+    "chainsawmanthemovierezearc": 6,
+    "fall2deadpoint": 14,
     "dune": 0,
-    "topgunmaverick": 18,
-    "michael": 18,
+    "topgunmaverick": 19,
+    "michael": 19,
     "projecthailmary": 0,
     "thehungergamessunriseonthereaping": 0,
     "lalaland": 0,
@@ -63,7 +63,7 @@
     "hexed": 0,
     "tristestropiques": 0,
     "detectiveconanfallenangelofthehighway": 0,
-    "heartofthebeast": 11
+    "heartofthebeast": 12
   },
   "prevPremiumRowCount": 208,
   "handledCandidates": {
@@ -133,9 +133,9 @@
       "reason": "제목이 정확히 일치하는 TMDB 항목이 없음 (검색어 '듄: 파트 2 특별판')"
     },
     "20268502": {
-      "date": "2026-12-01",
-      "action": "rejected",
-      "reason": "dateType이 2(디지털)라 한국 극장 개봉일이 TMDB에서 확정되지 않았음. 규칙상 개봉일을 단정할 수 없어 추가하지 않음. 개봉일이 극장 기준으로 확정되면 다시 검토."
+      "date": "2026-12-08",
+      "action": "needsHuman",
+      "reason": "TMDB에 KR 개봉 정보가 없음 (tmdbId 1457866)"
     },
     "20236295": {
       "date": "2026-12-07",
@@ -148,7 +148,7 @@
       "reason": "월드투어 콘서트 실황 영화(다큐멘터리·음악)라서 앱 대상이 아님."
     }
   },
-  "lastRunDate": "2026-12-07",
+  "lastRunDate": "2026-12-08",
   "observedPremiumFormats": {
     "hope": [
       "4DX",

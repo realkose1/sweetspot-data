@@ -1,1 +1,106 @@
-{}
+{
+  "seen": {
+    "1455686": "2026-12-08",
+    "1765072": "2026-12-08",
+    "1241052": "2026-12-08"
+  },
+  "handled": {
+    "1455686": {
+      "date": "2026-12-08",
+      "action": "rejected",
+      "reason": "미션산타: 개봉일(12.09)과 롯시픽 편성 소개만 확인됨. 롯데시네마 광음시네마는 음향 특화관 이름이라 작품 포맷 근거가 아님. IMAX·돌비 시네마·4DX·ScreenX 상영을 직접 밝힌 한국 공지를 찾지 못함. 7일 뒤 재확인."
+    },
+    "1765072": {
+      "date": "2026-12-08",
+      "action": "rejected",
+      "reason": "유 캔 씨 에브리씽: 개봉일(12.09)만 확인되고 특별관 포맷 상영 공지가 없음. 근거 없이 배지를 달지 않음."
+    },
+    "1241052": {
+      "date": "2026-12-08",
+      "action": "rejected",
+      "reason": "마우스: 날짜순 2편 제한과 검색 예산 때문에 이번에 검토하지 못함. 다음 점검에서 재확인."
+    }
+  },
+  "candidates": [
+    {
+      "tmdbId": 1455686,
+      "koTitle": "미션산타",
+      "originalTitle": "Misión Santa: Yoyo al rescate",
+      "date": "2026.12.09",
+      "dateType": 3,
+      "run": "71분",
+      "genre": "애니메이션 · 가족 · 모험",
+      "en": "MISSION SANTA: YOYO TO THE RESCUE"
+    },
+    {
+      "tmdbId": 1765072,
+      "koTitle": "유 캔 씨 에브리씽",
+      "originalTitle": "You Can See Everything",
+      "date": "2026.12.09",
+      "dateType": 3,
+      "run": "175분",
+      "genre": "다큐멘터리",
+      "en": "YOU CAN SEE EVERYTHING"
+    },
+    {
+      "tmdbId": 1241052,
+      "koTitle": "마우스",
+      "originalTitle": "Mouse",
+      "date": "2026.12.16",
+      "dateType": 3,
+      "run": "121분",
+      "genre": "드라마 · 코미디",
+      "en": "MOUSE"
+    },
+    {
+      "tmdbId": 1437696,
+      "koTitle": "파더랜드",
+      "originalTitle": "Fatherland",
+      "date": "2026.12.23",
+      "dateType": 3,
+      "run": "82분",
+      "genre": "드라마 · 역사",
+      "en": "FATHERLAND"
+    },
+    {
+      "tmdbId": 1300926,
+      "koTitle": "앵그리버드 3: 버드 아일랜드를 지켜라!",
+      "originalTitle": "The Angry Birds Movie 3",
+      "date": "2026.12.24",
+      "dateType": 3,
+      "run": "98분",
+      "genre": "모험 · 애니메이션 · 코미디 · 가족",
+      "en": "THE ANGRY BIRDS MOVIE 3"
+    },
+    {
+      "tmdbId": 15916,
+      "koTitle": "천사의 알",
+      "originalTitle": "天使のたまご",
+      "date": "2026.12.30",
+      "dateType": 3,
+      "run": "72분",
+      "genre": "애니메이션 · 판타지 · 미스터리 · SF",
+      "en": "ANGEL'S EGG"
+    },
+    {
+      "tmdbId": 791523,
+      "koTitle": "와일드우드",
+      "originalTitle": "Wildwood",
+      "date": "2027.01.06",
+      "dateType": 3,
+      "run": "131분",
+      "genre": "애니메이션 · 모험 · 판타지",
+      "en": "WILDWOOD"
+    },
+    {
+      "tmdbId": 1421903,
+      "koTitle": "웨어울프",
+      "originalTitle": "Werwulf",
+      "date": "2027.01.13",
+      "dateType": 3,
+      "run": "121분",
+      "genre": "공포 · 드라마 · 미스터리 · 스릴러",
+      "en": "WERWULF"
+    }
+  ]
+}
