@@ -2,7 +2,10 @@
   "seen": {
     "1455686": "2026-12-08",
     "1765072": "2026-12-08",
-    "1241052": "2026-12-08"
+    "1241052": "2026-12-08",
+    "1437696": "2026-12-09",
+    "1300926": "2026-12-09",
+    "15916": "2026-12-09"
   },
   "handled": {
     "1455686": {
@@ -19,29 +22,24 @@
       "date": "2026-12-08",
       "action": "rejected",
       "reason": "마우스: 날짜순 2편 제한과 검색 예산 때문에 이번에 검토하지 못함. 다음 점검에서 재확인."
+    },
+    "1437696": {
+      "date": "2026-12-09",
+      "action": "rejected",
+      "reason": "파더랜드: 12월 23일 개봉은 확인했지만 IMAX·돌비 시네마·4DX·ScreenX 상영을 한국 공지로 확인하지 못했습니다. 부산국제영화제 상영 포맷도 DCP였습니다. 근거가 없어 배지를 달지 않습니다."
+    },
+    "1300926": {
+      "date": "2026-12-09",
+      "action": "rejected",
+      "reason": "앵그리버드 3: 12월 24일 국내 개봉만 확인했습니다. 특수관 상영 공지가 검색에서 나오지 않았습니다."
+    },
+    "15916": {
+      "date": "2026-12-09",
+      "action": "rejected",
+      "reason": "천사의 알: 12월 30일 4K 복원판 개봉만 확인했습니다. 돌비 애트모스 음향 재구성은 돌비 시네마 상영 근거가 아니며, 다른 특수관 공지도 없습니다."
     }
   },
   "candidates": [
-    {
-      "tmdbId": 1455686,
-      "koTitle": "미션산타",
-      "originalTitle": "Misión Santa: Yoyo al rescate",
-      "date": "2026.12.09",
-      "dateType": 3,
-      "run": "71분",
-      "genre": "애니메이션 · 가족 · 모험",
-      "en": "MISSION SANTA: YOYO TO THE RESCUE"
-    },
-    {
-      "tmdbId": 1765072,
-      "koTitle": "유 캔 씨 에브리씽",
-      "originalTitle": "You Can See Everything",
-      "date": "2026.12.09",
-      "dateType": 3,
-      "run": "175분",
-      "genre": "다큐멘터리",
-      "en": "YOU CAN SEE EVERYTHING"
-    },
     {
       "tmdbId": 1241052,
       "koTitle": "마우스",
@@ -83,6 +81,16 @@
       "en": "ANGEL'S EGG"
     },
     {
+      "tmdbId": 1294380,
+      "koTitle": "실연당한 사람들을 위한 일곱 시 조찬모임",
+      "originalTitle": "실연당한 사람들을 위한 일곱 시 조찬모임",
+      "date": "2026.12.30",
+      "dateType": 3,
+      "run": "107분",
+      "genre": "드라마 · 로맨스",
+      "en": "SEVEN O'CLOCK BREAKFAST CLUB FOR THE BROKENHEARTED"
+    },
+    {
       "tmdbId": 791523,
       "koTitle": "와일드우드",
       "originalTitle": "Wildwood",
@@ -93,6 +101,26 @@
       "en": "WILDWOOD"
     },
     {
+      "tmdbId": 1316147,
+      "koTitle": "그랑프리 오브 유럽: 레이싱 대소동",
+      "originalTitle": "Grand Prix of Europe",
+      "date": "2027.01.06",
+      "dateType": 3,
+      "run": "98분",
+      "genre": "애니메이션 · 모험 · 코미디 · 가족",
+      "en": "GRAND PRIX OF EUROPE"
+    },
+    {
+      "tmdbId": 1496928,
+      "koTitle": "우리는 외계인",
+      "originalTitle": "我々は宇宙人",
+      "date": "2027.01.06",
+      "dateType": 3,
+      "run": "117분",
+      "genre": "애니메이션 · 드라마",
+      "en": "WE ARE ALIENS"
+    },
+    {
       "tmdbId": 1421903,
       "koTitle": "웨어울프",
       "originalTitle": "Werwulf",
@@ -101,6 +129,16 @@
       "run": "121분",
       "genre": "공포 · 드라마 · 미스터리 · 스릴러",
       "en": "WERWULF"
+    },
+    {
+      "tmdbId": 1553200,
+      "koTitle": "청춘 돼지는 디어프렌드의 꿈을 꾸지 않는다",
+      "originalTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+      "date": "2027.01.13",
+      "dateType": 3,
+      "run": "119분",
+      "genre": "애니메이션 · 드라마 · 미스터리 · 로맨스",
+      "en": "RASCAL DOES NOT DREAM OF A DEAR FRIEND"
     }
   ]
 }
