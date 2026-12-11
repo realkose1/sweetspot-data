@@ -881,9 +881,27 @@ def dotted(show_dt_iso: str) -> str:
     return show_dt_iso.replace("-", ".")
 
 
-def build_screening(works: dict, now: datetime) -> dict:
+def unreleased_work_ids(works: dict, curated: dict, today) -> dict:
+    """{workId: 'yyyy.mm.dd'} — KOBIS에 편성이 잡혔지만 개봉일이 오늘보다 뒤인 작품.
+
+    개봉일이 없거나 해석 못 하면 뺀다(= 현행대로 싣는다). 개봉 당일은 싣는다.
+    """
+    dates = {w.get("id"): w.get("date") for w in curated.get("works") or []}
+    out = {}
+    for work_id in works:
+        release = parse_curated_date(dates.get(work_id))
+        if release and release > today:
+            out[work_id] = dates[work_id]
+    return out
+
+
+def build_screening(works: dict, now: datetime, unreleased=()) -> dict:
     out_works = {}
     for work_id in sorted(works):
+        # 개봉 전 사전 상영 한 곳 때문에 앱 순위가 그 관으로만 좁혀졌다(듄: 파트 3,
+        # 2026-12-11 CGV 용산 IMAX). 계약: 미개봉작은 포맷 기준 순위. 발행 파일에서만 뺀다.
+        if work_id in unreleased:
+            continue
         halls = {}
         for hall_id in sorted(works[work_id]):
             slot = works[work_id][hall_id]
@@ -1148,7 +1166,11 @@ def main(argv=None) -> int:
             raise Abort(3, f"오늘 프리미엄 행 {premium_rows_today}건이 지난 실행"
                            f"({prev}건)의 50% 미만 — 전송 장애 의심, 발행 중단")
 
-        screening = build_screening(works, now)
+        unreleased = unreleased_work_ids(works, curated, now.date())
+        if unreleased:
+            print("개봉 전이라 screening.json에서 뺌: "
+                  + ", ".join(f"{k}({v})" for k, v in sorted(unreleased.items())))
+        screening = build_screening(works, now, unreleased)
         cand_list = build_candidates(candidates, state, today_iso)
         changes = update_state_and_retire(
             works, curated, state, premium_rows_today, now.date(), warn)
