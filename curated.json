@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataTimestamp": "2026-12-10T18:20:52+09:00",
+  "dataTimestamp": "2026-12-11T19:53:47+09:00",
   "works": [
     {
       "id": "odyssey",
@@ -594,7 +594,7 @@
       "open": null,
       "tmdbId": 1545621,
       "recommendedFormat": "SCREENX",
-      "premiumEnd": null
+      "premiumEnd": "2026.12.08"
     },
     {
       "id": "heartofthebeast",

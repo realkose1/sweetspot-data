@@ -38,19 +38,6 @@
     "firstSeenDate": "2026-11-16"
   },
   {
-    "movieCd": "20247221",
-    "kobisNm": "폭설",
-    "formats": [
-      "4DX",
-      "SUPERPLEX"
-    ],
-    "premiumFormats": [
-      "4DX"
-    ],
-    "theaterCount": 20,
-    "firstSeenDate": "2026-11-30"
-  },
-  {
     "movieCd": "20236295",
     "kobisNm": "듄: 파트2",
     "formats": [
@@ -62,6 +49,19 @@
     ],
     "theaterCount": 14,
     "firstSeenDate": "2026-12-07"
+  },
+  {
+    "movieCd": "20247221",
+    "kobisNm": "폭설",
+    "formats": [
+      "4DX",
+      "SUPERPLEX"
+    ],
+    "premiumFormats": [
+      "4DX"
+    ],
+    "theaterCount": 13,
+    "firstSeenDate": "2026-11-30"
   },
   {
     "movieCd": "20268502",
