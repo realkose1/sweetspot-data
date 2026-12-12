@@ -8,7 +8,7 @@
     "premiumFormats": [
       "4DX"
     ],
-    "theaterCount": 38,
+    "theaterCount": 37,
     "firstSeenDate": "2026-12-07"
   },
   {
@@ -51,19 +51,6 @@
     "firstSeenDate": "2026-12-07"
   },
   {
-    "movieCd": "20247221",
-    "kobisNm": "폭설",
-    "formats": [
-      "4DX",
-      "SUPERPLEX"
-    ],
-    "premiumFormats": [
-      "4DX"
-    ],
-    "theaterCount": 13,
-    "firstSeenDate": "2026-11-30"
-  },
-  {
     "movieCd": "20268502",
     "kobisNm": "클리프 부스의 더 뻔뻔한 모험",
     "formats": [
@@ -74,5 +61,18 @@
     ],
     "theaterCount": 13,
     "firstSeenDate": "2026-12-07"
+  },
+  {
+    "movieCd": "20247221",
+    "kobisNm": "폭설",
+    "formats": [
+      "4DX",
+      "SUPERPLEX"
+    ],
+    "premiumFormats": [
+      "4DX"
+    ],
+    "theaterCount": 12,
+    "firstSeenDate": "2026-11-30"
   }
 ]
