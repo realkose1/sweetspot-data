@@ -33,40 +33,41 @@
     "hexed": "2026-12-15",
     "tristestropiques": "2026-12-15",
     "detectiveconanfallenangelofthehighway": "2026-12-08",
-    "duneparthree": "2026-12-15"
+    "duneparthree": "2026-12-16",
+    "avengersdoomsday": "2026-12-16"
   },
   "noPremiumStreak": {
     "odyssey": 0,
     "spiderman": 0,
     "hope": 0,
-    "toystory5": 78,
-    "moana": 78,
-    "minions": 78,
-    "avengersendgame": 24,
-    "reawakenedman": 51,
-    "lookback": 50,
-    "whalefall": 35,
-    "guardiansofthevideogame": 24,
-    "colony": 44,
-    "streetfighter": 44,
-    "digger": 45,
-    "chiikawathemoviethesecretofthemermaidisland": 5,
-    "attackontitancrimsonbowandarrow": 16,
-    "chainsawmanthemovierezearc": 11,
-    "fall2deadpoint": 19,
-    "dune": 5,
-    "topgunmaverick": 24,
-    "michael": 24,
+    "toystory5": 79,
+    "moana": 79,
+    "minions": 79,
+    "avengersendgame": 25,
+    "reawakenedman": 52,
+    "lookback": 51,
+    "whalefall": 36,
+    "guardiansofthevideogame": 25,
+    "colony": 45,
+    "streetfighter": 45,
+    "digger": 46,
+    "chiikawathemoviethesecretofthemermaidisland": 6,
+    "attackontitancrimsonbowandarrow": 17,
+    "chainsawmanthemovierezearc": 12,
+    "fall2deadpoint": 20,
+    "dune": 6,
+    "topgunmaverick": 25,
+    "michael": 25,
     "projecthailmary": 0,
     "thehungergamessunriseonthereaping": 0,
     "lalaland": 0,
     "attackontitanwingsoffreedom": 0,
     "hexed": 0,
     "tristestropiques": 0,
-    "detectiveconanfallenangelofthehighway": 5,
-    "heartofthebeast": 17
+    "detectiveconanfallenangelofthehighway": 6,
+    "heartofthebeast": 18
   },
-  "prevPremiumRowCount": 230,
+  "prevPremiumRowCount": 242,
   "handledCandidates": {
     "20241110": {
       "date": "2026-09-21",
@@ -119,17 +120,17 @@
       "reason": "하이라이트 콘서트 실황(장르: 다큐멘터리·음악). 이 앱의 대상인 영화가 아니라 콘서트 실황이라 추가하지 않음."
     },
     "20247221": {
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "action": "rejected",
-      "reason": "TMDB 확정값(2024.10.23 개봉, 77분, 드라마·로맨스)이 이번 4DX 편성 작품과 다른 영화로 보임. CGV 페이지와 쇼박스 배급 보도상 4DX로 상영되는 '폭설'은 2026.11.18 개봉 미스터리 드라마(김윤석·구교환). 확정값을 그대로 옮기면 meta의 개봉일·장르가 틀려지므로 추가하지 않음. 올바른 tmdbId로 사람이 재매칭 필요."
+      "reason": "KOBIS의 '폭설'은 2026.11.18 개봉한 김윤석·구교환 주연 미스터리 영화(88~89분)로 보이나, 제공된 TMDB 값(1104331, 2024.10.23, 77분, 드라마·로맨스)은 다른 작품(Heavy Snow 2024)의 것으로 의심됨. 확정값이 실제 상영작과 달라 추가 보류, 사람 확인 필요"
     },
     "20268264": {
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "action": "needsHuman",
       "reason": "제목이 정확히 일치하는 TMDB 항목이 없음 (검색어 '임영웅ㅣ아임 히어로 더 스타디움 2')"
     },
     "20269088": {
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "action": "needsHuman",
       "reason": "제목이 정확히 일치하는 TMDB 항목이 없음 (검색어 '듄: 파트 2 특별판')"
     },
@@ -139,24 +140,32 @@
       "reason": "TMDB에 KR 개봉 정보가 없음 (tmdbId 1457866)"
     },
     "20236295": {
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "action": "needsHuman",
       "reason": "제목이 정확히 일치하는 TMDB 항목이 없음 (검색어 '듄: 파트2')"
     },
     "20258001": {
-      "date": "2026-12-07",
+      "date": "2026-12-14",
       "action": "rejected",
-      "reason": "월드투어 콘서트 실황 영화(다큐멘터리·음악)라서 앱 대상이 아님."
+      "reason": "지드래곤 인 시네마 [위버맨쉬]는 콘서트 실황(다큐멘터리·음악)이라 이 앱의 대상(영화)이 아님"
     }
   },
-  "lastRunDate": "2026-12-13",
+  "lastRunDate": "2026-12-14",
   "observedPremiumFormats": {
     "hope": [
       "4DX",
       "IMAX43"
     ],
     "duneparthree": [
+      "4DX",
+      "DOLBY",
+      "IMAX190",
       "IMAX43"
+    ],
+    "avengersdoomsday": [
+      "4DX",
+      "DOLBY",
+      "SCREENX"
     ],
     "odyssey": [
       "4DX"
