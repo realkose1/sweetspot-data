@@ -1,12 +1,5 @@
 {
-  "candidateFirstSeen": {
-    "20268264": "2026-11-16",
-    "20269088": "2026-11-30",
-    "20247221": "2026-11-30",
-    "20268502": "2026-12-07",
-    "20236295": "2026-12-07",
-    "20258001": "2026-12-07"
-  },
+  "candidateFirstSeen": {},
   "lastPremiumSeen": {
     "odyssey": "2026-12-15",
     "spiderman": "2026-12-15",
@@ -33,41 +26,43 @@
     "hexed": "2026-12-15",
     "tristestropiques": "2026-12-15",
     "detectiveconanfallenangelofthehighway": "2026-12-08",
-    "duneparthree": "2026-12-16",
-    "avengersdoomsday": "2026-12-16"
+    "duneparthree": "2026-12-18",
+    "avengersdoomsday": "2026-12-18"
   },
   "noPremiumStreak": {
-    "odyssey": 0,
-    "spiderman": 0,
-    "hope": 0,
-    "toystory5": 79,
-    "moana": 79,
-    "minions": 79,
-    "avengersendgame": 25,
-    "reawakenedman": 52,
-    "lookback": 51,
-    "whalefall": 36,
-    "guardiansofthevideogame": 25,
-    "colony": 45,
-    "streetfighter": 45,
-    "digger": 46,
-    "chiikawathemoviethesecretofthemermaidisland": 6,
-    "attackontitancrimsonbowandarrow": 17,
-    "chainsawmanthemovierezearc": 12,
-    "fall2deadpoint": 20,
-    "dune": 6,
-    "topgunmaverick": 25,
-    "michael": 25,
-    "projecthailmary": 0,
-    "thehungergamessunriseonthereaping": 0,
-    "lalaland": 0,
-    "attackontitanwingsoffreedom": 0,
-    "hexed": 0,
-    "tristestropiques": 0,
-    "detectiveconanfallenangelofthehighway": 6,
-    "heartofthebeast": 18
+    "odyssey": 1,
+    "spiderman": 1,
+    "hope": 1,
+    "toystory5": 80,
+    "moana": 80,
+    "minions": 80,
+    "avengersendgame": 26,
+    "reawakenedman": 53,
+    "lookback": 52,
+    "whalefall": 37,
+    "guardiansofthevideogame": 26,
+    "colony": 46,
+    "streetfighter": 46,
+    "digger": 47,
+    "chiikawathemoviethesecretofthemermaidisland": 7,
+    "attackontitancrimsonbowandarrow": 18,
+    "chainsawmanthemovierezearc": 13,
+    "fall2deadpoint": 21,
+    "dune": 7,
+    "topgunmaverick": 26,
+    "michael": 26,
+    "projecthailmary": 1,
+    "thehungergamessunriseonthereaping": 1,
+    "lalaland": 1,
+    "attackontitanwingsoffreedom": 1,
+    "hexed": 1,
+    "tristestropiques": 1,
+    "detectiveconanfallenangelofthehighway": 7,
+    "heartofthebeast": 19,
+    "duneparthree": 0,
+    "avengersdoomsday": 0
   },
-  "prevPremiumRowCount": 242,
+  "prevPremiumRowCount": 172,
   "handledCandidates": {
     "20241110": {
       "date": "2026-09-21",
@@ -150,12 +145,8 @@
       "reason": "지드래곤 인 시네마 [위버맨쉬]는 콘서트 실황(다큐멘터리·음악)이라 이 앱의 대상(영화)이 아님"
     }
   },
-  "lastRunDate": "2026-12-14",
+  "lastRunDate": "2026-12-16",
   "observedPremiumFormats": {
-    "hope": [
-      "4DX",
-      "IMAX43"
-    ],
     "duneparthree": [
       "4DX",
       "DOLBY",
@@ -166,27 +157,6 @@
       "4DX",
       "DOLBY",
       "SCREENX"
-    ],
-    "odyssey": [
-      "4DX"
-    ],
-    "thehungergamessunriseonthereaping": [
-      "4DX"
-    ],
-    "projecthailmary": [
-      "SCREENX"
-    ],
-    "spiderman": [
-      "SCREENX"
-    ],
-    "attackontitanwingsoffreedom": [
-      "4DX"
-    ],
-    "hexed": [
-      "4DX"
-    ],
-    "tristestropiques": [
-      "4DX"
     ]
   },
   "noPremiumSince": {
@@ -209,6 +179,15 @@
     "chainsawmanthemovierezearc": "2026-12-03",
     "chiikawathemoviethesecretofthemermaidisland": "2026-12-09",
     "dune": "2026-12-09",
-    "detectiveconanfallenangelofthehighway": "2026-12-09"
+    "detectiveconanfallenangelofthehighway": "2026-12-09",
+    "odyssey": "2026-12-16",
+    "spiderman": "2026-12-16",
+    "hope": "2026-12-16",
+    "projecthailmary": "2026-12-16",
+    "thehungergamessunriseonthereaping": "2026-12-16",
+    "lalaland": "2026-12-16",
+    "attackontitanwingsoffreedom": "2026-12-16",
+    "hexed": "2026-12-16",
+    "tristestropiques": "2026-12-16"
   }
 }
