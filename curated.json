@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataTimestamp": "2026-12-17T11:05:32+09:00",
+  "dataTimestamp": "2026-12-18T09:43:28+09:00",
   "works": [
     {
       "id": "odyssey",
@@ -21,7 +21,8 @@
       "hook": "CGV 용산 IMAX의 1.43:1 상영은 10월 20일에 끝났고, 11월 11일부터 17일까지 CGV 전국 IMAX관에서 재상영했어요",
       "open": null,
       "tmdbId": 1368337,
-      "recommendedFormat": "IMAX43"
+      "recommendedFormat": "IMAX43",
+      "premiumEnd": "2026.12.15"
     },
     {
       "id": "spiderman",
@@ -497,7 +498,7 @@
       "open": null,
       "tmdbId": 1300968,
       "recommendedFormat": "DOLBY",
-      "premiumEnd": null
+      "premiumEnd": "2026.12.15"
     },
     {
       "id": "lalaland",
@@ -516,7 +517,7 @@
       "open": null,
       "tmdbId": 313369,
       "recommendedFormat": "DOLBY",
-      "premiumEnd": null
+      "premiumEnd": "2026.12.15"
     },
     {
       "id": "attackontitanwingsoffreedom",
@@ -535,7 +536,7 @@
       "open": null,
       "tmdbId": 330081,
       "recommendedFormat": "4DX",
-      "premiumEnd": null
+      "premiumEnd": "2026.12.15"
     },
     {
       "id": "hexed",
@@ -555,7 +556,7 @@
       "open": null,
       "tmdbId": 1538497,
       "recommendedFormat": "DOLBY",
-      "premiumEnd": null
+      "premiumEnd": "2026.12.15"
     },
     {
       "id": "tristestropiques",
@@ -574,7 +575,7 @@
       "open": null,
       "tmdbId": 1317410,
       "recommendedFormat": "4DX",
-      "premiumEnd": null
+      "premiumEnd": "2026.12.15"
     },
     {
       "id": "detectiveconanfallenangelofthehighway",
