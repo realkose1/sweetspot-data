@@ -76,9 +76,9 @@
     "yongsanScreenX": {
       "theaCd": "001088",
       "theaNm": "CGV 용산아이파크몰",
-      "scrn": "^16관\\(SCREENX\\)$",
+      "scrn": "^04관$",
       "confidence": "reviewed",
-      "note": "같은 극장에 SCREENX 관이 2개; 번호 없는 쪽(리클라이너 등)으로 나머지 후보 배정"
+      "note": "4면 SCREENX(리클라이너)는 04관: KOBIS 04관이 2025-01-23부터 ScreenX 상영, 좌석 200 = 개관 보도(CJ뉴스 2025-01-23)의 '총 200석(프라이빗 박스 8석 포함)'. 16관(SCREENX)은 2022~2026 KOBIS 표본에서 디지털만 상영해서 뺐다. 14관은 yongsanScreenX14."
     },
     "yongsanScreenX14": {
       "theaCd": "001088",
@@ -318,8 +318,9 @@
     "gangnamScreenX": {
       "theaCd": "001123",
       "theaNm": "CGV 강남",
-      "scrn": "^SCREENX관$",
-      "confidence": "auto"
+      "scrn": "^SCREENX\\([24]관\\)$",
+      "confidence": "reviewed",
+      "note": "Old pattern '^SCREENX관$' matched nothing: KOBIS has named these SCREENX(2관)/SCREENX(4관), 61 seats each, since at least 2022. The app models 강남 ScreenX as one hall, so a showing in either counts. 4관 runs ScreenX throughout (closed ~2026-04-08..06-11); 2관 ran only 디지털 until a closure (2026-09-28..12-13), then ScreenX from 2026-12-14."
     },
     "gangneungScreenX": {
       "theaCd": "001194",
@@ -654,6 +655,13 @@
       "scrn": "^4DX$",
       "confidence": "auto"
     },
+    "cheonanScreenX": {
+      "theaCd": "005043",
+      "theaNm": "CGV 천안펜타포트",
+      "scrn": "^SCREENX\\ 관$",
+      "confidence": "reviewed",
+      "note": "KOBIS name is 'SCREENX 관' (inner space), 75 seats; the only ScreenX screen at this theater, running ScreenX since at least 2024-06. Absent from KOBIS 2026-09-07..11-26, back 2026-11-27."
+    },
     "cheongjuZwell4dx": {
       "theaCd": "004036",
       "theaNm": "CGV 청주지웰시티",
@@ -707,9 +715,9 @@
     "hongdaeScreenX": {
       "theaCd": "001222",
       "theaNm": "CGV 홍대",
-      "scrn": "^0[135]관\\(SCREENX\\)$",
+      "scrn": "^01관\\(SCREENX\\)$",
       "confidence": "reviewed",
-      "note": "KOBIS has three ScreenX screens; the app models 홍대 ScreenX as one hall, so a premium showing in any counts."
+      "note": "KOBIS names 01/03/05관 all '(SCREENX)' but only 01관 (72 seats) runs ScreenX; 03/05관 showed only 디지털 in every 2-week sample 2024-06..2026-12. 01관 was closed 2025-10-13..12-14 for renewal, reopened 2025-12-15."
     },
     "guuiEastpoleDolbyVision": {
       "theaCd": "001299",
@@ -726,14 +734,7 @@
       "note": "KOBIS labels the Dolby Vision/Atmos screen 'DVA관'. Hall-attribute format: any film shown in this screen counts."
     }
   },
-  "review": [
-    {
-      "hallId": "cheonanScreenX",
-      "reason": "RESURVEY: scrnNm 후보 0개 (theaCd 005043 CGV 천안펜타포트)",
-      "candidates": [],
-      "theaCd": "005043"
-    }
-  ],
+  "review": [],
   "notes": [
     "theaCd 002309 (메가박스 수원스타필드)의 scrnNm 'Dolby Atoms관'은 오타(Atmos의 철자 도치)가 아니라 KOBIS 응답에 실제로 존재하는 문자열 그대로 사용한 것 — 의도적 정확 일치(intentional-exact).",
     "findTheaCdList.do는 wideareaCd 파라미터를 무시한다 — 17개 광역코드 전부 동일한 전국 606개 극장 리스트를 반환했다. 지역별로 조회 범위를 좁히는 용도로 쓸 수 없다.",
