@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-12-21T09:18:11+09:00",
+  "checkedAt": "2026-12-21T22:02:29+09:00",
   "horizonDays": 3,
   "works": {
     "avengersdoomsday": {
@@ -81,6 +81,13 @@
           ],
           "lastSeen": "2026-12-23",
           "showsToday": 3
+        },
+        "cheonanScreenX": {
+          "formats": [
+            "SCREENX"
+          ],
+          "lastSeen": "2026-12-23",
+          "showsToday": 6
         },
         "cheonanTerminalUltra4dx": {
           "formats": [
@@ -236,6 +243,13 @@
           "lastSeen": "2026-12-23",
           "showsToday": 3
         },
+        "gangnamScreenX": {
+          "formats": [
+            "SCREENX"
+          ],
+          "lastSeen": "2026-12-23",
+          "showsToday": 11
+        },
         "gangneungScreenX": {
           "formats": [
             "SCREENX"
@@ -290,7 +304,7 @@
             "DOLBYVISION"
           ],
           "lastSeen": "2026-12-23",
-          "showsToday": 4
+          "showsToday": 5
         },
         "gwangbokSuperplex": {
           "formats": [
@@ -627,6 +641,13 @@
           ],
           "lastSeen": "2026-12-23",
           "showsToday": 3
+        },
+        "yongsanScreenX": {
+          "formats": [
+            "SCREENX"
+          ],
+          "lastSeen": "2026-12-23",
+          "showsToday": 7
         },
         "yongsanScreenX14": {
           "formats": [
