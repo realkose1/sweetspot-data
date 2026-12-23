@@ -14,7 +14,9 @@
     "1623376": "2026-12-11",
     "1147572": "2026-12-12",
     "1408207": "2026-12-16",
-    "621304": "2026-12-21"
+    "621304": "2026-12-21",
+    "1566920": "2026-12-23",
+    "878608": "2026-12-23"
   },
   "handled": {
     "1455686": {
@@ -38,9 +40,9 @@
       "reason": "개봉일은 12월 23일로 TMDB와 일치하지만, 국내 IMAX·돌비 시네마·4DX·ScreenX 상영 공지를 검색에서 찾지 못했습니다. 7일 뒤 재검토합니다."
     },
     "1300926": {
-      "date": "2026-12-16",
+      "date": "2026-12-23",
       "action": "rejected",
-      "reason": "12월 24일 개봉은 확인되지만, 국내 특별관 포맷 상영 공지가 없어 배지 근거가 없습니다. 7일 뒤 재검토합니다."
+      "reason": "한국어 기사에서 개봉일(12.24)과 배급(롯데엔터테인먼트)만 확인되고, IMAX·돌비 시네마·4DX·ScreenX 국내 상영을 명시한 문장은 찾지 못함. 근거 없이 배지를 달 수 없음."
     },
     "15916": {
       "date": "2026-12-16",
@@ -91,19 +93,19 @@
       "date": "2026-12-21",
       "action": "rejected",
       "reason": "개봉일(2027.01.20)은 국내 보도로 확인했으나, 한국에서 IMAX·돌비 시네마·4DX·ScreenX로 상영한다는 극장 공지나 국내 기사를 찾지 못했다. IMAX 공식 페이지의 1월 15일 일정은 북미 기준이고 'Filmed For IMAX'는 제작 사실이라 근거가 아니다. 7일 뒤 재확인한다."
+    },
+    "1566920": {
+      "date": "2026-12-23",
+      "action": "rejected",
+      "reason": "2027.01.20 개봉 확정 기사만 있고 특수관 포맷 상영을 명시한 한국 공지·기사는 찾지 못함. 이후 공지가 나오면 다시 검토."
+    },
+    "878608": {
+      "date": "2026-12-23",
+      "action": "rejected",
+      "reason": "이번 회차에는 날짜가 앞선 두 편을 먼저 검토했고 검색 예산상 확인하지 않음. 7일 뒤 재검토."
     }
   },
   "candidates": [
-    {
-      "tmdbId": 1437696,
-      "koTitle": "파더랜드",
-      "originalTitle": "Fatherland",
-      "date": "2026.12.23",
-      "dateType": 3,
-      "run": "82분",
-      "genre": "드라마 · 역사",
-      "en": "FATHERLAND"
-    },
     {
       "tmdbId": 1300926,
       "koTitle": "앵그리버드 3: 버드 아일랜드를 지켜라!",
@@ -131,7 +133,7 @@
       "date": "2027.01.13",
       "dateType": 3,
       "run": "121분",
-      "genre": "모험 · 코미디 · 판타지",
+      "genre": "모험 · 코미디 · 판타지 · 액션",
       "en": "JUMANJI: OPEN WORLD"
     },
     {
@@ -143,16 +145,6 @@
       "run": "121분",
       "genre": "공포",
       "en": "WERWULF"
-    },
-    {
-      "tmdbId": 1553200,
-      "koTitle": "청춘 돼지는 디어프렌드의 꿈을 꾸지 않는다",
-      "originalTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
-      "date": "2027.01.13",
-      "dateType": 3,
-      "run": "119분",
-      "genre": "애니메이션 · 드라마 · 미스터리 · 로맨스",
-      "en": "RASCAL DOES NOT DREAM OF A DEAR FRIEND"
     },
     {
       "tmdbId": 621304,
@@ -175,14 +167,24 @@
       "en": "ZERO A.D.: THE BIRTH OF CHRIST"
     },
     {
-      "tmdbId": 1623376,
-      "koTitle": "블루 록",
-      "originalTitle": "ブルーロック",
+      "tmdbId": 1566920,
+      "koTitle": "극장판 약사의 혼잣말: 망비의 비보",
+      "originalTitle": "劇場版 薬屋のひとりごと 亡妃の秘宝",
       "date": "2027.01.20",
       "dateType": 3,
-      "run": "128분",
-      "genre": "액션 · 드라마",
-      "en": "BLUE LOCK"
+      "run": "119분",
+      "genre": "애니메이션 · 드라마 · 미스터리",
+      "en": "THE APOTHECARY DIARIES: THE LATE LADY'S TREASURE"
+    },
+    {
+      "tmdbId": 878608,
+      "koTitle": "광야시대",
+      "originalTitle": "狂野时代",
+      "date": "2027.01.27",
+      "dateType": 3,
+      "run": "160분",
+      "genre": "SF · 판타지 · 드라마",
+      "en": "RESURRECTION"
     },
     {
       "tmdbId": 1147572,
@@ -190,7 +192,7 @@
       "originalTitle": "Narnia: The Magician's Nephew",
       "date": "2027.02.10",
       "dateType": 3,
-      "run": "120분",
+      "run": null,
       "genre": "액션 · 판타지 · 가족",
       "en": "NARNIA: THE MAGICIAN'S NEPHEW"
     }
