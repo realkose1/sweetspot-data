@@ -87,6 +87,20 @@
       "confidence": "reviewed",
       "note": "같은 극장에 SCREENX 관이 2개; 14관 번호로 특정"
     },
+    "yongsanScreenXLux": {
+      "theaCd": "001245",
+      "theaNm": "CINE de CHEF 용산아이파크몰",
+      "scrn": "^Cine de Chef$",
+      "confidence": "reviewed",
+      "note": "2026-12-07 개관일부터 KOBIS 'Cine de Chef'관이 ScreenX 상영. TEMPUR Cinema A·B는 일반 상영만 한다. 좌석 30은 CGV 예매 시간표(2026-12-24)."
+    },
+    "yeouidoScreenXLed": {
+      "theaCd": "001034",
+      "theaNm": "CGV 여의도",
+      "scrn": "^TEMPUR CINEMA$",
+      "confidence": "reviewed",
+      "note": "KOBIS 관 이름과 좌석 수(48)는 옛 값. 여의도에서 ScreenX를 상영하는 관은 이곳뿐이고, 상영은 2026-12 개관 뒤에 시작했다. 좌석 101은 CGV 예매 시간표(2026-12-24)."
+    },
     "yeouido4dx": {
       "theaCd": "001034",
       "theaNm": "CGV 여의도",

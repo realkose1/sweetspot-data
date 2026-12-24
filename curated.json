@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataTimestamp": "2026-12-24T10:19:04+09:00",
+  "dataTimestamp": "2026-12-24T10:21:58+09:00",
   "works": [
     {
       "id": "odyssey",
@@ -982,6 +982,52 @@
       "price": null,
       "lat": 37.53,
       "lon": 126.9647
+    },
+    {
+      "id": "yongsanScreenXLux",
+      "badge": "SCREENX",
+      "full": "씨네드쉐프 용산아이파크몰 SCREENX LUX",
+      "short": "용산 스크린엑스 LUX",
+      "place": "서울 용산",
+      "fmt": [
+        "SCREENX"
+      ],
+      "screen": null,
+      "ratioInfo": {
+        "shapeLabel": null,
+        "projectedRatio": "해당 없음 (측면 확장)",
+        "ratioNote": "2026-12 개관 · 씨네드쉐프 용산의 스트레스리스 리클라이너관",
+        "mismatchNote": null
+      },
+      "proj": null,
+      "sound": null,
+      "seats": 30,
+      "price": null,
+      "lat": 37.53,
+      "lon": 126.9647
+    },
+    {
+      "id": "yeouidoScreenXLed",
+      "badge": "SCREENX",
+      "full": "CGV 여의도 SCREENX LED (리클라이너)",
+      "short": "여의도 스크린엑스 LED",
+      "place": "서울 영등포",
+      "fmt": [
+        "SCREENX"
+      ],
+      "screen": "정면·좌우 3면 LED (크기 미공개)",
+      "ratioInfo": {
+        "shapeLabel": null,
+        "projectedRatio": "해당 없음 (측면 확장)",
+        "ratioNote": "2026-12 개관 · 국내 최초 SCREENX LED관",
+        "mismatchNote": null
+      },
+      "proj": "LED (자체발광, 영사기 없음)",
+      "sound": "16.1채널 (스피커 49개)",
+      "seats": 101,
+      "price": null,
+      "lat": 37.5252,
+      "lon": 126.926
     },
     {
       "id": "yeouido4dx",
