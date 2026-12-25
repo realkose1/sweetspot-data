@@ -1163,8 +1163,10 @@ def main() -> int:
     # 기본 단가의 ~10%로 재사용된다. max_uses는 기본 6 — 8편 점검에 충분. 개봉 예정
     # 후보가 실린 날만 늘린다(BASE_WEB_SEARCHES 주석).
     with client.messages.stream(
-        model="claude-sonnet-5-5",
+        model="claude-sonnet-5-6",
         max_tokens=32000,
+        # 5.5의 기본 effort는 high였고 5.6은 medium이다. 점검 깊이가 얕아지지 않게 적어 둔다.
+        output_config={"effort": "high"},
         cache_control={"type": "ephemeral"},
         tools=[{"type": "web_search_20260209", "name": "web_search",
                 "max_uses": web_searches}],
@@ -1180,7 +1182,7 @@ def main() -> int:
     searches = getattr(getattr(u, "server_tool_use", None), "web_search_requests", 0) or 0
     cache_read = getattr(u, "cache_read_input_tokens", 0) or 0
     cache_write = getattr(u, "cache_creation_input_tokens", 0) or 0
-    # claude-sonnet-5-5 단가 ($/1M): 입력 2 · 캐시 쓰기(5분) 2.5 · 캐시 읽기 0.2 · 출력 10, 검색 $0.01/회
+    # claude-sonnet-5-6 단가 ($/1M): 입력 2 · 캐시 쓰기(5분) 2.5 · 캐시 읽기 0.2 · 출력 10, 검색 $0.01/회
     cost = (u.input_tokens * 2 + cache_write * 2.5 + cache_read * 0.2 + u.output_tokens * 10) / 1e6 + searches * 0.01
     print(f"토큰: 입력 {u.input_tokens:,} / 캐시쓰기 {cache_write:,} / 캐시읽기 {cache_read:,} / 출력 {u.output_tokens:,} / 검색 {searches}회")
     print(f"예상 비용(정가 기준): ${cost:.2f}")
