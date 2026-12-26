@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataTimestamp": "2026-12-25T10:15:12+09:00",
+  "dataTimestamp": "2026-12-26T10:03:27+09:00",
   "works": [
     {
       "id": "odyssey",
@@ -494,7 +494,7 @@
         "DOLBY",
         "4DX"
       ],
-      "hook": "메가박스가 개봉일인 11월 18일부터 돌비 시네마와 돌비 비전+애트모스 특별관에서 상영해요",
+      "hook": "메가박스가 개봉일인 11월 18일부터 돌비 시네마와 돌비 비전+애트모스 특별관에서 상영했어요",
       "open": null,
       "tmdbId": 1300968,
       "recommendedFormat": "DOLBY",
@@ -513,7 +513,7 @@
       "badges": [
         "DOLBY"
       ],
-      "hook": "개봉 10주년 재개봉에 맞춰 메가박스가 11월 18일부터 돌비 시네마와 돌비 비전+애트모스 특별관에서 상영해요.",
+      "hook": "개봉 10주년 재개봉에 맞춰 메가박스가 11월 18일부터 돌비 시네마와 돌비 비전+애트모스 특별관에서 상영했어요",
       "open": null,
       "tmdbId": 313369,
       "recommendedFormat": "DOLBY",
@@ -532,7 +532,7 @@
       "badges": [
         "4DX"
       ],
-      "hook": "CGV 단독으로 재개봉하며 2D와 4DX로 상영해요",
+      "hook": "CGV 단독 재개봉으로 11월 25일부터 2D와 4DX로 상영했어요",
       "open": null,
       "tmdbId": 330081,
       "recommendedFormat": "4DX",
@@ -625,7 +625,7 @@
       "date": "2026.12.16",
       "run": null,
       "genre": "SF · 모험",
-      "meta": "2026.12.16 개봉 · SF/모험",
+      "meta": "2026.12.16 개봉 · 150분 · SF/모험",
       "badges": [
         "IMAX43",
         "IMAX190",
@@ -653,7 +653,7 @@
         "4DX",
         "SCREENX"
       ],
-      "hook": "12월 16일 한국에서 전 세계 최초로 개봉해요",
+      "hook": "12월 16일 한국에서 전 세계 최초로 개봉했고, 개봉 전에 돌비 시네마·4DX·ScreenX 상영이 확정됐어요",
       "open": "예매 진행 중",
       "tmdbId": 1003596,
       "recommendedFormat": "DOLBY",
