@@ -46,9 +46,9 @@
       "reason": "한국어 기사에서 개봉일(12.24)과 배급(롯데엔터테인먼트)만 확인되고, IMAX·돌비 시네마·4DX·ScreenX 국내 상영을 명시한 문장은 찾지 못함. 근거 없이 배지를 달 수 없음."
     },
     "15916": {
-      "date": "2026-12-16",
+      "date": "2026-12-27",
       "action": "rejected",
-      "reason": "국내 개봉일(12월 30일, 판씨네마 4K 복원판)은 확인했지만, CGV·롯데시네마·메가박스나 배급사가 한국에서 IMAX·돌비 시네마·4DX·ScreenX로 상영한다고 밝힌 공지는 찾지 못했습니다. 일본 돌비 시네마 프리미어는 해외 상영이라 근거가 아닙니다. 7일 뒤 다시 확인합니다."
+      "reason": "12월 30일 국내 개봉은 확인했으나, 국내에서 돌비 시네마·IMAX·4DX·ScreenX로 상영한다는 공지는 검색에서 찾지 못함. 돌비 시네마 관련 언급은 마스터 제작과 일본 상영 이야기이고, 돌비 애트모스는 배지 근거가 아님"
     },
     "791523": {
       "date": "2026-12-24",
@@ -113,6 +113,16 @@
   },
   "candidates": [
     {
+      "tmdbId": 15916,
+      "koTitle": "천사의 알",
+      "originalTitle": "天使のたまご",
+      "date": "2026.12.30",
+      "dateType": 3,
+      "run": "72분",
+      "genre": "애니메이션 · 판타지 · 미스터리 · SF",
+      "en": "ANGEL'S EGG"
+    },
+    {
       "tmdbId": 791523,
       "koTitle": "와일드우드",
       "originalTitle": "Wildwood",
@@ -141,16 +151,6 @@
       "run": "121분",
       "genre": "공포",
       "en": "WERWULF"
-    },
-    {
-      "tmdbId": 1553200,
-      "koTitle": "청춘 돼지는 디어프렌드의 꿈을 꾸지 않는다",
-      "originalTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
-      "date": "2027.01.13",
-      "dateType": 3,
-      "run": "119분",
-      "genre": "애니메이션 · 드라마 · 미스터리 · 로맨스",
-      "en": "RASCAL DOES NOT DREAM OF A DEAR FRIEND"
     },
     {
       "tmdbId": 621304,
@@ -193,14 +193,14 @@
       "en": "THE APOTHECARY DIARIES: THE LATE LADY'S TREASURE"
     },
     {
-      "tmdbId": 1623376,
-      "koTitle": "블루 록",
-      "originalTitle": "ブルーロック",
-      "date": "2027.01.20",
+      "tmdbId": 878608,
+      "koTitle": "광야시대",
+      "originalTitle": "狂野时代",
+      "date": "2027.01.27",
       "dateType": 3,
-      "run": "128분",
-      "genre": "액션 · 드라마",
-      "en": "BLUE LOCK"
+      "run": "160분",
+      "genre": "SF · 판타지 · 드라마",
+      "en": "RESURRECTION"
     },
     {
       "tmdbId": 1147572,

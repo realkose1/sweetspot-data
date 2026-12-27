@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataTimestamp": "2026-12-26T10:03:27+09:00",
+  "dataTimestamp": "2026-12-27T09:32:39+09:00",
   "works": [
     {
       "id": "odyssey",
@@ -182,7 +182,7 @@
         "4DX",
         "DOLBY"
       ],
-      "hook": "스크린X·돌비 시네마·4DX·아이맥스 특별관에서 모두 만날 수 있는 재개봉작이에요",
+      "hook": "9월 23일 재개봉 때 IMAX·돌비 시네마·4DX·ScreenX 특별관에서 선보인 작품이에요",
       "open": null,
       "tmdbId": 299534,
       "recommendedFormat": "IMAX190",
@@ -298,7 +298,7 @@
       "badges": [
         "4DX"
       ],
-      "hook": "개봉일인 10월 14일부터 CGV에서 4DX로 상영하는 작품이에요",
+      "hook": "개봉일인 10월 14일부터 CGV에서 4DX로 상영했던 작품이에요",
       "open": null,
       "tmdbId": 1153576,
       "recommendedFormat": "4DX",
@@ -356,7 +356,7 @@
         "4DX",
         "SCREENX"
       ],
-      "hook": "CGV 단독으로 재개봉했고 4DX관에서도 상영해요",
+      "hook": "10월 28일 CGV 단독 재개봉 때 4DX와 ScreenX로 상영했고, ScreenX 버전은 이때 새로 적용됐어요",
       "open": null,
       "tmdbId": 379088,
       "recommendedFormat": "4DX",
@@ -591,7 +591,7 @@
         "4DX",
         "SCREENX"
       ],
-      "hook": "8월 일반 개봉 이후 ScreenX와 4DX 특별관 포맷으로 다시 개봉하는 작품이에요",
+      "hook": "8월 일반 개봉 뒤 11월 26일에 4DX·ScreenX 특별관으로 다시 개봉했어요",
       "open": null,
       "tmdbId": 1545621,
       "recommendedFormat": "SCREENX",
