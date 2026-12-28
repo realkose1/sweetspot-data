@@ -91,9 +91,9 @@
       "reason": "제로 A.D.: 한 번에 최대 2편 규칙에 따라 이번 회차에는 검토하지 않음(날짜가 더 늦음). 한국 특수관 공지 미확인, 다음 회차에 재검토."
     },
     "621304": {
-      "date": "2026-12-21",
+      "date": "2026-12-28",
       "action": "rejected",
-      "reason": "개봉일(2027.01.20)은 국내 보도로 확인했으나, 한국에서 IMAX·돌비 시네마·4DX·ScreenX로 상영한다는 극장 공지나 국내 기사를 찾지 못했다. IMAX 공식 페이지의 1월 15일 일정은 북미 기준이고 'Filmed For IMAX'는 제작 사실이라 근거가 아니다. 7일 뒤 재확인한다."
+      "reason": "국내 개봉일(2027.01.20)은 확인했지만, 검색 결과에서 IMAX·돌비 시네마·4DX·ScreenX의 한국 상영 공지를 찾지 못함. 일본 IMAX 상영 발표는 근거에서 제외."
     },
     "1566920": {
       "date": "2026-12-23",
@@ -113,23 +113,13 @@
   },
   "candidates": [
     {
-      "tmdbId": 15916,
-      "koTitle": "천사의 알",
-      "originalTitle": "天使のたまご",
-      "date": "2026.12.30",
-      "dateType": 3,
-      "run": "72분",
-      "genre": "애니메이션 · 판타지 · 미스터리 · SF",
-      "en": "ANGEL'S EGG"
-    },
-    {
       "tmdbId": 791523,
       "koTitle": "와일드우드",
       "originalTitle": "Wildwood",
       "date": "2027.01.06",
       "dateType": 3,
       "run": "131분",
-      "genre": "애니메이션 · 판타지 · 모험",
+      "genre": "애니메이션 · 판타지 · 모험 · 가족",
       "en": "WILDWOOD"
     },
     {
@@ -151,6 +141,16 @@
       "run": "121분",
       "genre": "공포",
       "en": "WERWULF"
+    },
+    {
+      "tmdbId": 1553200,
+      "koTitle": "청춘 돼지는 디어프렌드의 꿈을 꾸지 않는다",
+      "originalTitle": "青春ブタ野郎はディアフレンドの夢を見ない",
+      "date": "2027.01.13",
+      "dateType": 3,
+      "run": "119분",
+      "genre": "애니메이션 · 드라마 · 미스터리 · 로맨스",
+      "en": "RASCAL DOES NOT DREAM OF A DEAR FRIEND"
     },
     {
       "tmdbId": 621304,
