@@ -503,6 +503,21 @@ def validate_hook_invariant(works: list) -> None:
         )
 
 
+def fill_run_from_meta(works: list) -> None:
+    """run이 비었는데 meta에 상영시간이 있으면 run을 채운다.
+
+    듄: 파트 3와 어벤져스: 둠스데이는 상영시간이 나오기 전에 추가됐고, 나중에 봇이
+    meta만 "150분"으로 고치고 run은 null로 남겼다. iOS 앱(1.0.6까지)은 run이 없으면
+    영화 상세의 개봉일·장르 줄을 통째로 숨긴다 (2026-12-31).
+    """
+    for w in works:
+        if w.get("run"):
+            continue
+        m = re.search(r"(?:^|· )(\d{2,3}분)(?= ·|$)", w.get("meta") or "")
+        if m:
+            w["run"] = m.group(1)
+
+
 def validate_meta_invariant(works: list) -> None:
     """meta 한 줄이 같은 레코드의 date·badges와 모순되지 않아야 한다.
 
@@ -1375,6 +1390,7 @@ def main() -> int:
     # 관심사이므로, 반영 전 상태가 아니라 반영 후 상태를 봐야 한다. 새로 추가한
     # 작품도 같은 불변식을 지나간다.
     validate_hook_invariant(data["works"])
+    fill_run_from_meta(data["works"])
     validate_meta_invariant(data["works"])
     # 발행 직전 감사(audit_feed.py)와 같은 규칙을 쓰기 전에 한 번 더. 여기서
     # 걸리면 아무것도 쓰지 않는다.
