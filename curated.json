@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "dataTimestamp": "2026-12-29T12:35:45+09:00",
+  "dataTimestamp": "2026-12-30T10:54:37+09:00",
   "works": [
     {
       "id": "odyssey",
@@ -317,7 +317,7 @@
       "badges": [
         "DOLBY"
       ],
-      "hook": "돌비 비전과 돌비 애트모스가 적용된 돌비 시네마 특별관에서 상영하는 작품이에요",
+      "hook": "10월 개봉 때 돌비 비전과 돌비 애트모스를 적용한 돌비 시네마에서 상영했던 작품이에요",
       "open": null,
       "tmdbId": 1248832,
       "recommendedFormat": "DOLBY",
@@ -474,7 +474,7 @@
         "4DX",
         "SCREENX"
       ],
-      "hook": "감독들이 안내한 상영 포맷 기준으로 돌비 시네마에서는 2.0:1 화면비로 상영해요",
+      "hook": "감독들이 안내한 포맷별 화면비 기준으로 돌비 시네마 상영본은 2.0:1이에요",
       "open": null,
       "tmdbId": 687163,
       "recommendedFormat": "DOLBY",
