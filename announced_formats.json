@@ -1,1 +1,12 @@
-{}
+{
+  "wildwood": {
+    "tmdbId": 791523,
+    "formats": {
+      "4DX": {
+        "source": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899725",
+        "quote": "라이카 스튜디오의 스톱모션 애니메이션 ‘와일드우드’가 2027년 1월 6일 일반 상영과 4DX 동시 개봉을 확정하고 4DX 포스터를 공개했다고 30일 밝혔다.",
+        "verifiedAt": "2026-12-31"
+      }
+    }
+  }
+}
