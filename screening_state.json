@@ -26,39 +26,39 @@
     "hexed": "2026-12-15",
     "tristestropiques": "2026-12-15",
     "detectiveconanfallenangelofthehighway": "2026-12-08",
-    "duneparthree": "2027-01-02",
-    "avengersdoomsday": "2027-01-02"
+    "duneparthree": "2027-01-03",
+    "avengersdoomsday": "2027-01-03"
   },
   "noPremiumStreak": {
-    "odyssey": 13,
-    "spiderman": 13,
-    "hope": 0,
-    "toystory5": 92,
-    "moana": 92,
-    "minions": 92,
-    "avengersendgame": 38,
-    "reawakenedman": 65,
-    "lookback": 64,
-    "whalefall": 49,
-    "guardiansofthevideogame": 38,
-    "colony": 58,
-    "streetfighter": 58,
-    "digger": 59,
-    "chiikawathemoviethesecretofthemermaidisland": 19,
-    "attackontitancrimsonbowandarrow": 30,
-    "chainsawmanthemovierezearc": 25,
-    "fall2deadpoint": 33,
-    "dune": 19,
-    "topgunmaverick": 38,
-    "michael": 38,
-    "projecthailmary": 13,
-    "thehungergamessunriseonthereaping": 13,
-    "lalaland": 13,
-    "attackontitanwingsoffreedom": 13,
-    "hexed": 13,
-    "tristestropiques": 13,
-    "detectiveconanfallenangelofthehighway": 19,
-    "heartofthebeast": 31,
+    "odyssey": 14,
+    "spiderman": 14,
+    "hope": 1,
+    "toystory5": 93,
+    "moana": 93,
+    "minions": 93,
+    "avengersendgame": 39,
+    "reawakenedman": 66,
+    "lookback": 65,
+    "whalefall": 50,
+    "guardiansofthevideogame": 39,
+    "colony": 59,
+    "streetfighter": 59,
+    "digger": 60,
+    "chiikawathemoviethesecretofthemermaidisland": 20,
+    "attackontitancrimsonbowandarrow": 31,
+    "chainsawmanthemovierezearc": 26,
+    "fall2deadpoint": 34,
+    "dune": 20,
+    "topgunmaverick": 39,
+    "michael": 39,
+    "projecthailmary": 14,
+    "thehungergamessunriseonthereaping": 14,
+    "lalaland": 14,
+    "attackontitanwingsoffreedom": 14,
+    "hexed": 14,
+    "tristestropiques": 14,
+    "detectiveconanfallenangelofthehighway": 20,
+    "heartofthebeast": 32,
     "duneparthree": 0,
     "avengersdoomsday": 0
   },
@@ -145,7 +145,7 @@
       "reason": "지드래곤 인 시네마 [위버맨쉬]는 콘서트 실황(다큐멘터리·음악)이라 이 앱의 대상(영화)이 아님"
     }
   },
-  "lastRunDate": "2026-12-31",
+  "lastRunDate": "2027-01-01",
   "observedPremiumFormats": {
     "duneparthree": [
       "4DX",
@@ -156,9 +156,6 @@
     "avengersdoomsday": [
       "4DX",
       "DOLBY",
-      "SCREENX"
-    ],
-    "hope": [
       "SCREENX"
     ]
   },
@@ -190,6 +187,7 @@
     "lalaland": "2026-12-16",
     "attackontitanwingsoffreedom": "2026-12-16",
     "hexed": "2026-12-16",
-    "tristestropiques": "2026-12-16"
+    "tristestropiques": "2026-12-16",
+    "hope": "2027-01-01"
   }
 }
